@@ -1,0 +1,243 @@
+{
+  "note": "Chords marked 'standard_arrangement' come from public ukulele or guitar charts and are common versions, not necessarily what any particular performer plays. Charts differ, so use them as a starting point and adjust to your voice. Chord names are what matter: standard G-C-E-A ukulele shapes apply. Source links were opened and loaded in December 2026.",
+  "chordsSourceFlags": {
+    "standard_arrangement": "Chords taken from a public chart for a standard arrangement.",
+    "confirmed_by_katherine": "Chords stated by Katherine Brodsky in her own words.",
+    "not_published": "No public chord chart found; work out by ear."
+  },
+  "favorites": [
+    {
+      "id": "hallelujah",
+      "title": "Hallelujah",
+      "artist": "Leonard Cohen (also widely played in Jeff Buckley's arrangement)",
+      "favorite": true,
+      "key": "C",
+      "chords": [
+        "C",
+        "Am",
+        "F",
+        "G",
+        "Em",
+        "E7 (some versions)"
+      ],
+      "strum": "six-eight",
+      "strumNote": "Chart suggests a 6/8 lilt, also a flowing down-up pattern. Fingerpicking works well too.",
+      "difficulty": "beginner-intermediate",
+      "reason": "A slow, 6/8 song built on a handful of chords. It teaches the swaying feel and steady chord changes.",
+      "chordsFlag": "standard_arrangement",
+      "source": {
+        "label": "UkuTabs, Hallelujah (Leonard Cohen)",
+        "url": "https://ukutabs.com/l/leonard-cohen/hallelujah/"
+      },
+      "altSource": {
+        "label": "Jon Michael Swift, Hallelujah ukulele lesson",
+        "url": "https://jonmichaelswift.com/lessons/video-lesson-library/the-songwriters-grooves-project/the-super-simple-strumming-series-for-ukulele/hallelujah-ukulele-lesson/"
+      },
+      "katherineNote": "Katherine posted a video titled 'Hallelujah' on Nov 23, 2026. In a Nov 17 reply she told a follower that Jeff Buckley's Hallelujah is one she 'can actually play'. She did not say which chords or strum she uses."
+    },
+    {
+      "id": "yesterday-is-here",
+      "title": "Yesterday Is Here",
+      "artist": "Tom Waits",
+      "favorite": true,
+      "key": "Am",
+      "chords": [
+        "Am",
+        "E (or E7)",
+        "C",
+        "F",
+        "D, Dm or Dmaj7 (charts differ)"
+      ],
+      "strum": "waltz",
+      "strumNote": "Charts do not give a strum. Suggested practice approach: a slow swaying waltz or triplet feel. This is a suggestion, not a statement about the recording.",
+      "difficulty": "intermediate",
+      "reason": "A moody minor-key ballad that mostly rocks between Am and E, with a few color chords. It is a great Waits-style song to build the minor sound.",
+      "chordsFlag": "standard_arrangement",
+      "source": {
+        "label": "Guitaretab, Yesterday Is Here (guitar chart, same chord names)",
+        "url": "https://www.guitaretab.com/t/tom-waits/118582.html"
+      },
+      "katherineNote": "Katherine posted her cover on Nov 17, 2026, calling it 'a work-in-progress'. She did not say which chords she plays."
+    },
+    {
+      "id": "im-a-contradiction",
+      "title": "I'm a Contradiction",
+      "artist": "Katherine Brodsky (original)",
+      "favorite": true,
+      "key": null,
+      "chords": [],
+      "strum": null,
+      "strumNote": "No chords or strum pattern have been published that we could find.",
+      "difficulty": "unknown",
+      "reason": "An original song by Katherine Brodsky. A good chance to practice working a song out by ear.",
+      "chordsFlag": "not_published",
+      "source": {
+        "label": "Katherine Brodsky's post on X",
+        "url": "https://x.com/mysteriouskat/status/2124928785862840327"
+      },
+      "katherineNote": "Katherine posted the song on Nov 23, 2026 as an original. No chords were given in the post or in the replies we read. Try finding the key by humming the first note, then test chords one at a time. Common starting points for a minor-leaning song are Am, F, C and G, but that is a guess for ear training, not her actual chords."
+    }
+  ],
+  "similar": [
+    {
+      "id": "hurt",
+      "title": "Hurt",
+      "artist": "Johnny Cash (written by Nine Inch Nails)",
+      "key": "C",
+      "chords": [
+        "C",
+        "Dsus2",
+        "Am",
+        "D",
+        "G",
+        "F"
+      ],
+      "strum": "basic-4",
+      "strumNote": "Chart gives no strum. Slow down strums or gentle fingerpicking suit the mood.",
+      "difficulty": "beginner-intermediate",
+      "reason": "A dark, spare, folky ballad on six simple chords. Good for the one-minute change work on Am, C and D.",
+      "chordsFlag": "standard_arrangement",
+      "source": {
+        "label": "Ukulele Tabs, Hurt (Johnny Cash)",
+        "url": "https://www.ukulele-tabs.com/uke-songs/johnny-cash/hurt-uke-tab-4381.html"
+      }
+    },
+    {
+      "id": "dont-think-twice",
+      "title": "Don't Think Twice, It's All Right",
+      "artist": "Bob Dylan",
+      "key": "C (easier version)",
+      "chords": [
+        "C",
+        "G",
+        "Am",
+        "F",
+        "C7"
+      ],
+      "strum": "basic-4",
+      "strumNote": "Steady down strums or an island strum. Fingerpicking also works.",
+      "difficulty": "beginner",
+      "reason": "A folk standard with gentle changes. It lets you practice smooth C, G, Am and F loops while singing.",
+      "chordsFlag": "standard_arrangement",
+      "source": {
+        "label": "Ukulele Cheats, Don't Think Twice",
+        "url": "https://ukulelecheats.com/bob-dylan-dont-think-twice-its-alright-ukulele-chords/"
+      },
+      "sourceNote": "Chords shown in the easier key of C. The original recording is in a different key."
+    },
+    {
+      "id": "so-long-marianne",
+      "title": "So Long, Marianne",
+      "artist": "Leonard Cohen",
+      "key": "A",
+      "chords": [
+        "A",
+        "Bm",
+        "D",
+        "G",
+        "F#m",
+        "E",
+        "E4 (Esus4)",
+        "E7"
+      ],
+      "strum": "d-du-udu",
+      "strumNote": "Chart gives no strum. Start with steady down strums, then try the island strum.",
+      "difficulty": "intermediate",
+      "reason": "More Cohen, with a bouncy, folky feel. Teaches F#m, Bm and the E sus move.",
+      "chordsFlag": "standard_arrangement",
+      "source": {
+        "label": "Tab4U, So Long, Marianne",
+        "url": "https://en.tab4u.com/tabs/songs/3299_Leonard_Cohen_-_So_Long%2C_Marianne.html?type=ukulele"
+      }
+    },
+    {
+      "id": "suzanne",
+      "title": "Suzanne",
+      "artist": "Leonard Cohen",
+      "key": "E",
+      "chords": [
+        "E",
+        "F#m",
+        "G#m",
+        "A"
+      ],
+      "strum": "fingerpick-arpeggio",
+      "strumNote": "Chart suggests a steady 4/4. Rolling fingerpicking suits this song.",
+      "difficulty": "intermediate",
+      "reason": "A flowing, poetic Cohen song with a repeating pattern. Great for practicing a rolling arpeggio.",
+      "chordsFlag": "standard_arrangement",
+      "source": {
+        "label": "UkuTabs, Suzanne (Leonard Cohen)",
+        "url": "https://ukutabs.com/l/leonard-cohen/suzanne/"
+      },
+      "sourceNote": "The chart names these chords Gbm and Abm. They are the same chords as F#m and G#m."
+    },
+    {
+      "id": "hope-i-dont-fall-in-love",
+      "title": "I Hope That I Don't Fall in Love With You",
+      "artist": "Tom Waits",
+      "key": "C (one version)",
+      "chords": [
+        "C",
+        "F",
+        "G7sus4",
+        "G7"
+      ],
+      "strum": "waltz",
+      "strumNote": "A slow, swaying ballad feel. Charts do not give a strum, so a gentle waltz or slow four-count strum is a starting point.",
+      "difficulty": "beginner-intermediate",
+      "reason": "A classic early Waits ballad with a simple loop and a color chord. A gentle step toward the Waits sound.",
+      "chordsFlag": "standard_arrangement",
+      "source": {
+        "label": "Ukulele PDF chart, I Hope That I Don't Fall in Love With You",
+        "url": "https://ukulele-pdf.com/wp-content/uploads/2020/12/I-hope-that-I-dont-fall-in-love-with-you-Tom-Waits-Song-2.pdf"
+      },
+      "sourceNote": "Other charts use a different key such as G, C and D. Pick whichever fits your voice."
+    },
+    {
+      "id": "martha",
+      "title": "Martha",
+      "artist": "Tom Waits",
+      "key": "D",
+      "chords": [
+        "D",
+        "A7",
+        "Bm",
+        "A",
+        "G",
+        "B7",
+        "Em"
+      ],
+      "strum": "basic-4",
+      "strumNote": "Chart suggests a slow ballad pulse with down strums and a down-down-up-up pattern.",
+      "difficulty": "intermediate",
+      "reason": "A tender Waits song that exercises D, A7 and Bm changes. The slow tempo gives you time.",
+      "chordsFlag": "standard_arrangement",
+      "source": {
+        "label": "UkuTabs, Martha (Tom Waits)",
+        "url": "https://ukutabs.com/t/tom-waits/martha/"
+      }
+    },
+    {
+      "id": "into-my-arms",
+      "title": "Into My Arms",
+      "artist": "Nick Cave and the Bad Seeds",
+      "key": "C (one version)",
+      "chords": [
+        "C",
+        "G",
+        "F"
+      ],
+      "strum": "basic-4",
+      "strumNote": "Slow, gentle down strums or soft fingerpicking.",
+      "difficulty": "beginner",
+      "reason": "A hushed, moody ballad with few chords. Good for working on tone and quiet dynamics.",
+      "chordsFlag": "standard_arrangement",
+      "source": {
+        "label": "Bruce Watson, Into My Arms (PDF chart)",
+        "url": "https://www.brucewatsonmusic.com/music/uke/intomyarms.pdf"
+      },
+      "sourceNote": "Other charts are in the key of F. The key you choose should fit your singing range."
+    }
+  ]
+}

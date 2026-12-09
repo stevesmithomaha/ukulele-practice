@@ -1,0 +1,1120 @@
+{
+  "title": "4-week ukulele practice plan",
+  "audience": "Beginner to intermediate players of any style. Written for standard G-C-E-A tuning (soprano, concert or tenor).",
+  "sessionLength": "About 20 to 30 minutes on practice days, 15 on the light day, 10 on the review day.",
+  "weeklyRhythm": [
+    {
+      "day": "Monday",
+      "kind": "practice"
+    },
+    {
+      "day": "Tuesday",
+      "kind": "practice"
+    },
+    {
+      "day": "Wednesday",
+      "kind": "practice"
+    },
+    {
+      "day": "Thursday",
+      "kind": "practice"
+    },
+    {
+      "day": "Friday",
+      "kind": "practice"
+    },
+    {
+      "day": "Saturday",
+      "kind": "light"
+    },
+    {
+      "day": "Sunday",
+      "kind": "rest-review"
+    }
+  ],
+  "safety": "Stop a movement that causes sharp pain. Sore fingertips are normal early on; shaking or aching hands and wrists are a sign to rest. Short fingers or small hands are common: angle your hand and try alternate fingerings.",
+  "weeks": [
+    {
+      "week": 1,
+      "theme": "Foundations: four friendly chords",
+      "goal": "Play C, Am, F and G cleanly and strum a steady pattern.",
+      "days": [
+        {
+          "day": "Monday",
+          "kind": "practice",
+          "focus": "New material",
+          "exercises": [
+            {
+              "name": "Warm-up",
+              "minutes": 3,
+              "type": "warm-up",
+              "instructions": "Shake out your hands and wrists. Play each open string slowly, four times. Then press each fret 1-2-3-4 on one string with one finger per fret (a 'spider walk'), up and down."
+            },
+            {
+              "name": "Chord-change drill: Am to F",
+              "minutes": 6,
+              "type": "chord-change",
+              "drillRef": "am-f",
+              "instructions": "Do three one-minute rounds. Switch between the chords as many times as you can with every string ringing. Write down your best score. Target this week: 20 clean changes per minute."
+            },
+            {
+              "name": "Strumming drill: Down strums, four to the bar",
+              "minutes": 6,
+              "type": "strumming",
+              "drillRef": "basic-4",
+              "bpm": 60,
+              "instructions": "Pattern: D  D  D  D. Start at 60 BPM on the metronome and play it on a muted or simple chord for two minutes. When it is clean, add 4 BPM. Goal over time: 90 BPM. One steady down strum on each beat. Count 1 2 3 4 out loud. Keep the wrist loose and let the nail or fingertips brush all four strings."
+            },
+            {
+              "name": "Song work",
+              "minutes": 8,
+              "type": "song",
+              "songRef": "hallelujah",
+              "instructions": "Play the verse chords of Hallelujah (C, Am, F, G) one bar each, slowly, with a single down strum per count. Slow it down until it is clean, then play it three times in a row without stopping."
+            },
+            {
+              "name": "Cool-down: record yourself",
+              "minutes": 3,
+              "type": "cool-down",
+              "instructions": "Record about 30 to 60 seconds of what you worked on with your phone. Listen back once. Write down one thing that went well and one thing to fix next time."
+            }
+          ],
+          "totalMinutes": 26
+        },
+        {
+          "day": "Tuesday",
+          "kind": "practice",
+          "focus": "Second song and second strum",
+          "exercises": [
+            {
+              "name": "Warm-up",
+              "minutes": 3,
+              "type": "warm-up",
+              "instructions": "Shake out your hands and wrists. Play each open string slowly, four times. Then press each fret 1-2-3-4 on one string with one finger per fret (a 'spider walk'), up and down."
+            },
+            {
+              "name": "Chord-change drill: C to G",
+              "minutes": 6,
+              "type": "chord-change",
+              "drillRef": "c-g",
+              "instructions": "Do three one-minute rounds. Switch between the chords as many times as you can with every string ringing. Write down your best score. Target this week: 15 clean changes per minute."
+            },
+            {
+              "name": "Strumming drill: Island strum",
+              "minutes": 6,
+              "type": "strumming",
+              "drillRef": "d-du-udu",
+              "bpm": 60,
+              "instructions": "Pattern: D  D U  U D U. Start at 60 BPM on the metronome and play it on a muted or simple chord for two minutes. When it is clean, add 4 BPM. Goal over time: 100 BPM. Count 1 2 & 3 & 4 &. Down on 1, down on 2, up on the & after 2, up on the & after 3, down on 4, up on the & after 4. Keep the hand moving down and up in a steady motion, and just miss the strings on beats you skip."
+            },
+            {
+              "name": "Song work",
+              "minutes": 8,
+              "type": "song",
+              "songRef": "dont-think-twice",
+              "instructions": "Loop the chord pattern C, G, Am, F from Don't Think Twice at a slow, steady tempo. Slow it down until it is clean, then play it three times in a row without stopping."
+            },
+            {
+              "name": "Cool-down: record yourself",
+              "minutes": 3,
+              "type": "cool-down",
+              "instructions": "Record about 30 to 60 seconds of what you worked on with your phone. Listen back once. Write down one thing that went well and one thing to fix next time."
+            }
+          ],
+          "totalMinutes": 26
+        },
+        {
+          "day": "Wednesday",
+          "kind": "practice",
+          "focus": "Fingerpicking and chords",
+          "exercises": [
+            {
+              "name": "Warm-up",
+              "minutes": 3,
+              "type": "warm-up",
+              "instructions": "Shake out your hands and wrists. Play each open string slowly, four times. Then press each fret 1-2-3-4 on one string with one finger per fret (a 'spider walk'), up and down."
+            },
+            {
+              "name": "Chord-change drill: F to C",
+              "minutes": 6,
+              "type": "chord-change",
+              "drillRef": "f-c",
+              "instructions": "Do three one-minute rounds. Switch between the chords as many times as you can with every string ringing. Write down your best score. Target this week: 15 clean changes per minute."
+            },
+            {
+              "name": "Strumming drill: Rolling arpeggio",
+              "minutes": 6,
+              "type": "strumming",
+              "drillRef": "fingerpick-arpeggio",
+              "bpm": 50,
+              "instructions": "Pattern: C  E  A  E  (strings 3-2-1-2). Start at 50 BPM on the metronome and play it on a muted or simple chord for two minutes. When it is clean, add 4 BPM. Goal over time: 80 BPM. Pick the C, E, A, then E strings in a repeating loop while holding one chord. This is a classic pattern to carry a quiet verse."
+            },
+            {
+              "name": "Song work",
+              "minutes": 8,
+              "type": "song",
+              "songRef": "hallelujah",
+              "instructions": "Play the first part of the song using the fingerpicking pattern from today's drill, even if it is slow. Slow it down until it is clean, then play it three times in a row without stopping."
+            },
+            {
+              "name": "Cool-down: record yourself",
+              "minutes": 3,
+              "type": "cool-down",
+              "instructions": "Record about 30 to 60 seconds of what you worked on with your phone. Listen back once. Write down one thing that went well and one thing to fix next time."
+            }
+          ],
+          "totalMinutes": 26
+        },
+        {
+          "day": "Thursday",
+          "kind": "practice",
+          "focus": "Trouble spots",
+          "exercises": [
+            {
+              "name": "Warm-up",
+              "minutes": 3,
+              "type": "warm-up",
+              "instructions": "Shake out your hands and wrists. Play each open string slowly, four times. Then press each fret 1-2-3-4 on one string with one finger per fret (a 'spider walk'), up and down."
+            },
+            {
+              "name": "Chord-change drill: C to Am",
+              "minutes": 4,
+              "type": "chord-change",
+              "drillRef": "c-am",
+              "instructions": "Do three one-minute rounds. Switch between the chords as many times as you can with every string ringing. Write down your best score. Target this week: 25 clean changes per minute."
+            },
+            {
+              "name": "Chord-change drill: G to Am",
+              "minutes": 4,
+              "type": "chord-change",
+              "drillRef": "g-am",
+              "instructions": "Do three one-minute rounds. Switch between the chords as many times as you can with every string ringing. Write down your best score. Target this week: 20 clean changes per minute."
+            },
+            {
+              "name": "Strumming drill: Island strum",
+              "minutes": 5,
+              "type": "strumming",
+              "drillRef": "d-du-udu",
+              "bpm": 60,
+              "instructions": "Pattern: D  D U  U D U. Start at 60 BPM on the metronome and play it on a muted or simple chord for two minutes. When it is clean, add 4 BPM. Goal over time: 100 BPM. Count 1 2 & 3 & 4 &. Down on 1, down on 2, up on the & after 2, up on the & after 3, down on 4, up on the & after 4. Keep the hand moving down and up in a steady motion, and just miss the strings on beats you skip."
+            },
+            {
+              "name": "Song work",
+              "minutes": 6,
+              "type": "song",
+              "songRef": "dont-think-twice",
+              "instructions": "Pick the two hardest chord changes in the song and loop just those, slowly. Slow it down until it is clean, then play it three times in a row without stopping."
+            },
+            {
+              "name": "Cool-down: record yourself",
+              "minutes": 3,
+              "type": "cool-down",
+              "instructions": "Record about 30 to 60 seconds of what you worked on with your phone. Listen back once. Write down one thing that went well and one thing to fix next time."
+            }
+          ],
+          "totalMinutes": 25
+        },
+        {
+          "day": "Friday",
+          "kind": "practice",
+          "focus": "Run-through and push",
+          "exercises": [
+            {
+              "name": "Warm-up",
+              "minutes": 3,
+              "type": "warm-up",
+              "instructions": "Shake out your hands and wrists. Play each open string slowly, four times. Then press each fret 1-2-3-4 on one string with one finger per fret (a 'spider walk'), up and down."
+            },
+            {
+              "name": "Chord-change drill: Am to F",
+              "minutes": 4,
+              "type": "chord-change",
+              "drillRef": "am-f",
+              "instructions": "Do three one-minute rounds. Switch between the chords as many times as you can with every string ringing. Write down your best score. Target this week: 20 clean changes per minute."
+            },
+            {
+              "name": "Metronome push",
+              "minutes": 5,
+              "type": "strumming",
+              "instructions": "Pick today's favorite strum pattern. Play it for two clean minutes, add 4 BPM, and repeat. Stop when it gets messy and note the top clean BPM.",
+              "drillRef": "basic-4"
+            },
+            {
+              "name": "Song work",
+              "minutes": 9,
+              "type": "song",
+              "songRef": "hallelujah",
+              "instructions": "Play the whole song start to finish without stopping, even if you make mistakes. Keep going. Slow it down until it is clean, then play it three times in a row without stopping."
+            },
+            {
+              "name": "Cool-down: record yourself",
+              "minutes": 3,
+              "type": "cool-down",
+              "instructions": "Record about 30 to 60 seconds of what you worked on with your phone. Listen back once. Write down one thing that went well and one thing to fix next time."
+            }
+          ],
+          "totalMinutes": 24
+        },
+        {
+          "day": "Saturday",
+          "kind": "light",
+          "focus": "Play for fun",
+          "exercises": [
+            {
+              "name": "Warm-up",
+              "minutes": 3,
+              "type": "warm-up",
+              "instructions": "Open strings and a few easy chords. Nothing fancy."
+            },
+            {
+              "name": "Play for fun",
+              "minutes": 12,
+              "type": "free-play",
+              "instructions": "Play any song from the song list or anything you love. No metronome, no scoring, no stopping to fix mistakes. Sing along if you want to."
+            }
+          ],
+          "totalMinutes": 15
+        },
+        {
+          "day": "Sunday",
+          "kind": "rest-review",
+          "focus": "Rest and review",
+          "exercises": [
+            {
+              "name": "Listen back",
+              "minutes": 5,
+              "type": "review",
+              "instructions": "Listen to this week's recordings. Pick one thing you are proud of and one thing to work on."
+            },
+            {
+              "name": "Update your tracker",
+              "minutes": 5,
+              "type": "review",
+              "instructions": "Log your best one-minute scores, top clean BPM and each song's status (learning, playable or performance-ready). Set one goal for next week."
+            },
+            {
+              "name": "Optional rest",
+              "minutes": 0,
+              "type": "rest",
+              "instructions": "No ukulele required. Rest your hands."
+            }
+          ],
+          "totalMinutes": 10
+        }
+      ]
+    },
+    {
+      "week": 2,
+      "theme": "Swaying feel: 6/8 and the first minor color",
+      "goal": "Add Em, Dsus2/D and the 6/8 lilt. Start the trouble-spot change Am to E7.",
+      "days": [
+        {
+          "day": "Monday",
+          "kind": "practice",
+          "focus": "New material",
+          "exercises": [
+            {
+              "name": "Warm-up",
+              "minutes": 3,
+              "type": "warm-up",
+              "instructions": "Shake out your hands and wrists. Play each open string slowly, four times. Then press each fret 1-2-3-4 on one string with one finger per fret (a 'spider walk'), up and down."
+            },
+            {
+              "name": "Chord-change drill: G to Em",
+              "minutes": 6,
+              "type": "chord-change",
+              "drillRef": "g-em",
+              "instructions": "Do three one-minute rounds. Switch between the chords as many times as you can with every string ringing. Write down your best score. Target this week: 15 clean changes per minute."
+            },
+            {
+              "name": "Strumming drill: 6/8 lilt",
+              "minutes": 6,
+              "type": "strumming",
+              "drillRef": "six-eight",
+              "bpm": 50,
+              "instructions": "Pattern: D  -  U  D  -  U. Start at 50 BPM on the metronome and play it on a muted or simple chord for two minutes. When it is clean, add 4 BPM. Goal over time: 70 BPM. Count 1 2 3 4 5 6 with two big beats of three. Down on 1, up on 3, down on 4, up on 6. Think 'rocking boat'. A flowing alternative is down on 1, up on 2, down on 4, up on 5. This is the feel most Hallelujah arrangements use."
+            },
+            {
+              "name": "Song work",
+              "minutes": 8,
+              "type": "song",
+              "songRef": "hallelujah",
+              "instructions": "Play the full verse and chorus of Hallelujah with the 6/8 lilt. Sing or hum along. Slow it down until it is clean, then play it three times in a row without stopping."
+            },
+            {
+              "name": "Cool-down: record yourself",
+              "minutes": 3,
+              "type": "cool-down",
+              "instructions": "Record about 30 to 60 seconds of what you worked on with your phone. Listen back once. Write down one thing that went well and one thing to fix next time."
+            }
+          ],
+          "totalMinutes": 26
+        },
+        {
+          "day": "Tuesday",
+          "kind": "practice",
+          "focus": "Second song and second strum",
+          "exercises": [
+            {
+              "name": "Warm-up",
+              "minutes": 3,
+              "type": "warm-up",
+              "instructions": "Shake out your hands and wrists. Play each open string slowly, four times. Then press each fret 1-2-3-4 on one string with one finger per fret (a 'spider walk'), up and down."
+            },
+            {
+              "name": "Chord-change drill: Am to E7",
+              "minutes": 6,
+              "type": "chord-change",
+              "drillRef": "am-e7",
+              "instructions": "Do three one-minute rounds. Switch between the chords as many times as you can with every string ringing. Write down your best score. Target this week: 10 clean changes per minute."
+            },
+            {
+              "name": "Strumming drill: Down down up up down up",
+              "minutes": 6,
+              "type": "strumming",
+              "drillRef": "ddud-u-du",
+              "bpm": 60,
+              "instructions": "Pattern: D D U U D U. Start at 60 BPM on the metronome and play it on a muted or simple chord for two minutes. When it is clean, add 4 BPM. Goal over time: 100 BPM. Say 'down, down, up, up, down, up'. Slow it way down first. Loop it until it feels automatic, then switch chords on the first down."
+            },
+            {
+              "name": "Song work",
+              "minutes": 8,
+              "type": "song",
+              "songRef": "hurt",
+              "instructions": "Learn the chord order of Hurt (C, Dsus2, Am, D, G, F). Work one line at a time. Slow it down until it is clean, then play it three times in a row without stopping."
+            },
+            {
+              "name": "Cool-down: record yourself",
+              "minutes": 3,
+              "type": "cool-down",
+              "instructions": "Record about 30 to 60 seconds of what you worked on with your phone. Listen back once. Write down one thing that went well and one thing to fix next time."
+            }
+          ],
+          "totalMinutes": 26
+        },
+        {
+          "day": "Wednesday",
+          "kind": "practice",
+          "focus": "Fingerpicking and chords",
+          "exercises": [
+            {
+              "name": "Warm-up",
+              "minutes": 3,
+              "type": "warm-up",
+              "instructions": "Shake out your hands and wrists. Play each open string slowly, four times. Then press each fret 1-2-3-4 on one string with one finger per fret (a 'spider walk'), up and down."
+            },
+            {
+              "name": "Chord-change drill: Dsus2 to D",
+              "minutes": 6,
+              "type": "chord-change",
+              "drillRef": "dsus2-d",
+              "instructions": "Do three one-minute rounds. Switch between the chords as many times as you can with every string ringing. Write down your best score. Target this week: 20 clean changes per minute."
+            },
+            {
+              "name": "Strumming drill: Rolling arpeggio",
+              "minutes": 6,
+              "type": "strumming",
+              "drillRef": "fingerpick-arpeggio",
+              "bpm": 50,
+              "instructions": "Pattern: C  E  A  E  (strings 3-2-1-2). Start at 50 BPM on the metronome and play it on a muted or simple chord for two minutes. When it is clean, add 4 BPM. Goal over time: 80 BPM. Pick the C, E, A, then E strings in a repeating loop while holding one chord. This is a classic pattern to carry a quiet verse."
+            },
+            {
+              "name": "Song work",
+              "minutes": 8,
+              "type": "song",
+              "songRef": "hallelujah",
+              "instructions": "Play the first part of the song using the fingerpicking pattern from today's drill, even if it is slow. Slow it down until it is clean, then play it three times in a row without stopping."
+            },
+            {
+              "name": "Cool-down: record yourself",
+              "minutes": 3,
+              "type": "cool-down",
+              "instructions": "Record about 30 to 60 seconds of what you worked on with your phone. Listen back once. Write down one thing that went well and one thing to fix next time."
+            }
+          ],
+          "totalMinutes": 26
+        },
+        {
+          "day": "Thursday",
+          "kind": "practice",
+          "focus": "Trouble spots",
+          "exercises": [
+            {
+              "name": "Warm-up",
+              "minutes": 3,
+              "type": "warm-up",
+              "instructions": "Shake out your hands and wrists. Play each open string slowly, four times. Then press each fret 1-2-3-4 on one string with one finger per fret (a 'spider walk'), up and down."
+            },
+            {
+              "name": "Chord-change drill: E7 to Am",
+              "minutes": 4,
+              "type": "chord-change",
+              "drillRef": "e7-am",
+              "instructions": "Do three one-minute rounds. Switch between the chords as many times as you can with every string ringing. Write down your best score. Target this week: 10 clean changes per minute."
+            },
+            {
+              "name": "Chord-change drill: C to Am",
+              "minutes": 4,
+              "type": "chord-change",
+              "drillRef": "c-am",
+              "instructions": "Do three one-minute rounds. Switch between the chords as many times as you can with every string ringing. Write down your best score. Target this week: 35 clean changes per minute."
+            },
+            {
+              "name": "Strumming drill: Down down up up down up",
+              "minutes": 5,
+              "type": "strumming",
+              "drillRef": "ddud-u-du",
+              "bpm": 60,
+              "instructions": "Pattern: D D U U D U. Start at 60 BPM on the metronome and play it on a muted or simple chord for two minutes. When it is clean, add 4 BPM. Goal over time: 100 BPM. Say 'down, down, up, up, down, up'. Slow it way down first. Loop it until it feels automatic, then switch chords on the first down."
+            },
+            {
+              "name": "Song work",
+              "minutes": 6,
+              "type": "song",
+              "songRef": "hurt",
+              "instructions": "Pick the two hardest chord changes in the song and loop just those, slowly. Slow it down until it is clean, then play it three times in a row without stopping."
+            },
+            {
+              "name": "Cool-down: record yourself",
+              "minutes": 3,
+              "type": "cool-down",
+              "instructions": "Record about 30 to 60 seconds of what you worked on with your phone. Listen back once. Write down one thing that went well and one thing to fix next time."
+            }
+          ],
+          "totalMinutes": 25
+        },
+        {
+          "day": "Friday",
+          "kind": "practice",
+          "focus": "Run-through and push",
+          "exercises": [
+            {
+              "name": "Warm-up",
+              "minutes": 3,
+              "type": "warm-up",
+              "instructions": "Shake out your hands and wrists. Play each open string slowly, four times. Then press each fret 1-2-3-4 on one string with one finger per fret (a 'spider walk'), up and down."
+            },
+            {
+              "name": "Chord-change drill: G to Am",
+              "minutes": 4,
+              "type": "chord-change",
+              "drillRef": "g-am",
+              "instructions": "Do three one-minute rounds. Switch between the chords as many times as you can with every string ringing. Write down your best score. Target this week: 30 clean changes per minute."
+            },
+            {
+              "name": "Metronome push",
+              "minutes": 5,
+              "type": "strumming",
+              "instructions": "Pick today's favorite strum pattern. Play it for two clean minutes, add 4 BPM, and repeat. Stop when it gets messy and note the top clean BPM.",
+              "drillRef": "six-eight"
+            },
+            {
+              "name": "Song work",
+              "minutes": 9,
+              "type": "song",
+              "songRef": "hallelujah",
+              "instructions": "Play the whole song start to finish without stopping, even if you make mistakes. Keep going. Slow it down until it is clean, then play it three times in a row without stopping."
+            },
+            {
+              "name": "Cool-down: record yourself",
+              "minutes": 3,
+              "type": "cool-down",
+              "instructions": "Record about 30 to 60 seconds of what you worked on with your phone. Listen back once. Write down one thing that went well and one thing to fix next time."
+            }
+          ],
+          "totalMinutes": 24
+        },
+        {
+          "day": "Saturday",
+          "kind": "light",
+          "focus": "Play for fun",
+          "exercises": [
+            {
+              "name": "Warm-up",
+              "minutes": 3,
+              "type": "warm-up",
+              "instructions": "Open strings and a few easy chords. Nothing fancy."
+            },
+            {
+              "name": "Play for fun",
+              "minutes": 12,
+              "type": "free-play",
+              "instructions": "Play any song from the song list or anything you love. No metronome, no scoring, no stopping to fix mistakes. Sing along if you want to."
+            }
+          ],
+          "totalMinutes": 15
+        },
+        {
+          "day": "Sunday",
+          "kind": "rest-review",
+          "focus": "Rest and review",
+          "exercises": [
+            {
+              "name": "Listen back",
+              "minutes": 5,
+              "type": "review",
+              "instructions": "Listen to this week's recordings. Pick one thing you are proud of and one thing to work on."
+            },
+            {
+              "name": "Update your tracker",
+              "minutes": 5,
+              "type": "review",
+              "instructions": "Log your best one-minute scores, top clean BPM and each song's status (learning, playable or performance-ready). Set one goal for next week."
+            },
+            {
+              "name": "Optional rest",
+              "minutes": 0,
+              "type": "rest",
+              "instructions": "No ukulele required. Rest your hands."
+            }
+          ],
+          "totalMinutes": 10
+        }
+      ]
+    },
+    {
+      "week": 3,
+      "theme": "Moody minor: waltz, swing and fingerpicking",
+      "goal": "Play an Am, E, C, F song with a swaying waltz or swing feel, and begin simple fingerpicking.",
+      "days": [
+        {
+          "day": "Monday",
+          "kind": "practice",
+          "focus": "New material",
+          "exercises": [
+            {
+              "name": "Warm-up",
+              "minutes": 3,
+              "type": "warm-up",
+              "instructions": "Shake out your hands and wrists. Run the 1-2-3-4 spider walk on each string, then play C, Am, F, G slowly as a loose warm-up, one strum each."
+            },
+            {
+              "name": "Chord-change drill: Am to E7",
+              "minutes": 6,
+              "type": "chord-change",
+              "drillRef": "am-e7",
+              "instructions": "Do three one-minute rounds. Switch between the chords as many times as you can with every string ringing. Write down your best score. Target this week: 20 clean changes per minute."
+            },
+            {
+              "name": "Strumming drill: Waltz strum",
+              "minutes": 6,
+              "type": "strumming",
+              "drillRef": "waltz",
+              "bpm": 60,
+              "instructions": "Pattern: D  D U  D U  (or D  D  D). Start at 60 BPM on the metronome and play it on a muted or simple chord for two minutes. When it is clean, add 4 BPM. Goal over time: 96 BPM. Count 1 2 3. Start with a firm down on 1 and lighter strums on 2 and 3. A slow waltz feel suits moody, swaying songs."
+            },
+            {
+              "name": "Song work",
+              "minutes": 8,
+              "type": "song",
+              "songRef": "yesterday-is-here",
+              "instructions": "Learn the chord order of Yesterday Is Here (Am, E, C, F, and a D-type chord). Start with the intro loop and one verse, slowly. Slow it down until it is clean, then play it three times in a row without stopping."
+            },
+            {
+              "name": "Cool-down: record yourself",
+              "minutes": 3,
+              "type": "cool-down",
+              "instructions": "Record about 30 to 60 seconds of what you worked on with your phone. Listen back once. Write down one thing that went well and one thing to fix next time."
+            }
+          ],
+          "totalMinutes": 26
+        },
+        {
+          "day": "Tuesday",
+          "kind": "practice",
+          "focus": "Second song and second strum",
+          "exercises": [
+            {
+              "name": "Warm-up",
+              "minutes": 3,
+              "type": "warm-up",
+              "instructions": "Shake out your hands and wrists. Run the 1-2-3-4 spider walk on each string, then play C, Am, F, G slowly as a loose warm-up, one strum each."
+            },
+            {
+              "name": "Chord-change drill: Am to C to F to E7",
+              "minutes": 6,
+              "type": "chord-change",
+              "drillRef": "am-c-f-e7",
+              "instructions": "Do three one-minute rounds. Switch between the chords as many times as you can with every string ringing. Write down your best score. Target this week: 8 clean changes per minute."
+            },
+            {
+              "name": "Strumming drill: Triplet swing",
+              "minutes": 6,
+              "type": "strumming",
+              "drillRef": "triplet-swing",
+              "bpm": 40,
+              "instructions": "Pattern: D - U   D - U   D - U   D - U. Start at 40 BPM on the metronome and play it on a muted or simple chord for two minutes. When it is clean, add 4 BPM. Goal over time: 66 BPM. Count 1-trip-let 2-trip-let 3-trip-let 4-trip-let. Strum down on each count number and up on the 'let'. Skip the middle 'trip' for a lazy, swaying feel. Good for slow bluesy or barroom ballads."
+            },
+            {
+              "name": "Song work",
+              "minutes": 8,
+              "type": "song",
+              "songRef": "martha",
+              "instructions": "Start Martha: D, A7, Bm, A, G. Play the intro loop at a slow tempo. Slow it down until it is clean, then play it three times in a row without stopping."
+            },
+            {
+              "name": "Cool-down: record yourself",
+              "minutes": 3,
+              "type": "cool-down",
+              "instructions": "Record about 30 to 60 seconds of what you worked on with your phone. Listen back once. Write down one thing that went well and one thing to fix next time."
+            }
+          ],
+          "totalMinutes": 26
+        },
+        {
+          "day": "Wednesday",
+          "kind": "practice",
+          "focus": "Fingerpicking and chords",
+          "exercises": [
+            {
+              "name": "Warm-up",
+              "minutes": 3,
+              "type": "warm-up",
+              "instructions": "Shake out your hands and wrists. Run the 1-2-3-4 spider walk on each string, then play C, Am, F, G slowly as a loose warm-up, one strum each."
+            },
+            {
+              "name": "Chord-change drill: D to A7",
+              "minutes": 6,
+              "type": "chord-change",
+              "drillRef": "d-a7",
+              "instructions": "Do three one-minute rounds. Switch between the chords as many times as you can with every string ringing. Write down your best score. Target this week: 20 clean changes per minute."
+            },
+            {
+              "name": "Strumming drill: Basic fingerpicking (thumb, index, middle, ring)",
+              "minutes": 6,
+              "type": "strumming",
+              "drillRef": "fingerpick-basic",
+              "bpm": 50,
+              "instructions": "Pattern: P  i  m  a  m  i. Start at 50 BPM on the metronome and play it on a muted or simple chord for two minutes. When it is clean, add 4 BPM. Goal over time: 80 BPM. On a standard G-C-E-A ukulele, thumb takes the G (4th) string, index takes C (3rd), middle takes E (2nd), ring takes A (1st). Pick them in order up the strings, then back down, one string per count. Hold a chord shape the whole time and let the notes ring."
+            },
+            {
+              "name": "Song work",
+              "minutes": 8,
+              "type": "song",
+              "songRef": "yesterday-is-here",
+              "instructions": "Play the first part of the song using the fingerpicking pattern from today's drill, even if it is slow. Slow it down until it is clean, then play it three times in a row without stopping."
+            },
+            {
+              "name": "Cool-down: record yourself",
+              "minutes": 3,
+              "type": "cool-down",
+              "instructions": "Record about 30 to 60 seconds of what you worked on with your phone. Listen back once. Write down one thing that went well and one thing to fix next time."
+            }
+          ],
+          "totalMinutes": 26
+        },
+        {
+          "day": "Thursday",
+          "kind": "practice",
+          "focus": "Trouble spots",
+          "exercises": [
+            {
+              "name": "Warm-up",
+              "minutes": 3,
+              "type": "warm-up",
+              "instructions": "Shake out your hands and wrists. Run the 1-2-3-4 spider walk on each string, then play C, Am, F, G slowly as a loose warm-up, one strum each."
+            },
+            {
+              "name": "Chord-change drill: E7 to Am",
+              "minutes": 4,
+              "type": "chord-change",
+              "drillRef": "e7-am",
+              "instructions": "Do three one-minute rounds. Switch between the chords as many times as you can with every string ringing. Write down your best score. Target this week: 20 clean changes per minute."
+            },
+            {
+              "name": "Chord-change drill: A7 to Bm",
+              "minutes": 4,
+              "type": "chord-change",
+              "drillRef": "a7-bm",
+              "instructions": "Do three one-minute rounds. Switch between the chords as many times as you can with every string ringing. Write down your best score. Target this week: 10 clean changes per minute."
+            },
+            {
+              "name": "Strumming drill: Triplet swing",
+              "minutes": 5,
+              "type": "strumming",
+              "drillRef": "triplet-swing",
+              "bpm": 40,
+              "instructions": "Pattern: D - U   D - U   D - U   D - U. Start at 40 BPM on the metronome and play it on a muted or simple chord for two minutes. When it is clean, add 4 BPM. Goal over time: 66 BPM. Count 1-trip-let 2-trip-let 3-trip-let 4-trip-let. Strum down on each count number and up on the 'let'. Skip the middle 'trip' for a lazy, swaying feel. Good for slow bluesy or barroom ballads."
+            },
+            {
+              "name": "Song work",
+              "minutes": 6,
+              "type": "song",
+              "songRef": "martha",
+              "instructions": "Pick the two hardest chord changes in the song and loop just those, slowly. Slow it down until it is clean, then play it three times in a row without stopping."
+            },
+            {
+              "name": "Cool-down: record yourself",
+              "minutes": 3,
+              "type": "cool-down",
+              "instructions": "Record about 30 to 60 seconds of what you worked on with your phone. Listen back once. Write down one thing that went well and one thing to fix next time."
+            }
+          ],
+          "totalMinutes": 25
+        },
+        {
+          "day": "Friday",
+          "kind": "practice",
+          "focus": "Run-through and push",
+          "exercises": [
+            {
+              "name": "Warm-up",
+              "minutes": 3,
+              "type": "warm-up",
+              "instructions": "Shake out your hands and wrists. Run the 1-2-3-4 spider walk on each string, then play C, Am, F, G slowly as a loose warm-up, one strum each."
+            },
+            {
+              "name": "Chord-change drill: F to C",
+              "minutes": 4,
+              "type": "chord-change",
+              "drillRef": "f-c",
+              "instructions": "Do three one-minute rounds. Switch between the chords as many times as you can with every string ringing. Write down your best score. Target this week: 35 clean changes per minute."
+            },
+            {
+              "name": "Metronome push",
+              "minutes": 5,
+              "type": "strumming",
+              "instructions": "Pick today's favorite strum pattern. Play it for two clean minutes, add 4 BPM, and repeat. Stop when it gets messy and note the top clean BPM.",
+              "drillRef": "waltz"
+            },
+            {
+              "name": "Song work",
+              "minutes": 9,
+              "type": "song",
+              "songRef": "yesterday-is-here",
+              "instructions": "Play the whole song start to finish without stopping, even if you make mistakes. Keep going. Slow it down until it is clean, then play it three times in a row without stopping."
+            },
+            {
+              "name": "Cool-down: record yourself",
+              "minutes": 3,
+              "type": "cool-down",
+              "instructions": "Record about 30 to 60 seconds of what you worked on with your phone. Listen back once. Write down one thing that went well and one thing to fix next time."
+            }
+          ],
+          "totalMinutes": 24
+        },
+        {
+          "day": "Saturday",
+          "kind": "light",
+          "focus": "Play for fun",
+          "exercises": [
+            {
+              "name": "Warm-up",
+              "minutes": 3,
+              "type": "warm-up",
+              "instructions": "Open strings and a few easy chords. Nothing fancy."
+            },
+            {
+              "name": "Play for fun",
+              "minutes": 12,
+              "type": "free-play",
+              "instructions": "Play any song from the song list or anything you love. No metronome, no scoring, no stopping to fix mistakes. Sing along if you want to."
+            }
+          ],
+          "totalMinutes": 15
+        },
+        {
+          "day": "Sunday",
+          "kind": "rest-review",
+          "focus": "Rest and review",
+          "exercises": [
+            {
+              "name": "Listen back",
+              "minutes": 5,
+              "type": "review",
+              "instructions": "Listen to this week's recordings. Pick one thing you are proud of and one thing to work on."
+            },
+            {
+              "name": "Update your tracker",
+              "minutes": 5,
+              "type": "review",
+              "instructions": "Log your best one-minute scores, top clean BPM and each song's status (learning, playable or performance-ready). Set one goal for next week."
+            },
+            {
+              "name": "Optional rest",
+              "minutes": 0,
+              "type": "rest",
+              "instructions": "No ukulele required. Rest your hands."
+            }
+          ],
+          "totalMinutes": 10
+        }
+      ]
+    },
+    {
+      "week": 4,
+      "theme": "Put it together and perform",
+      "goal": "Play two songs start to finish, record a take, and try an original-by-ear challenge.",
+      "days": [
+        {
+          "day": "Monday",
+          "kind": "practice",
+          "focus": "New material",
+          "exercises": [
+            {
+              "name": "Warm-up",
+              "minutes": 3,
+              "type": "warm-up",
+              "instructions": "Shake out your hands and wrists. Run the 1-2-3-4 spider walk on each string, then play C, Am, F, G slowly as a loose warm-up, one strum each."
+            },
+            {
+              "name": "Chord-change drill: Am to C to F to E7",
+              "minutes": 6,
+              "type": "chord-change",
+              "drillRef": "am-c-f-e7",
+              "instructions": "Do three one-minute rounds. Switch between the chords as many times as you can with every string ringing. Write down your best score. Target this week: 12 clean changes per minute."
+            },
+            {
+              "name": "Strumming drill: Waltz strum",
+              "minutes": 6,
+              "type": "strumming",
+              "drillRef": "waltz",
+              "bpm": 60,
+              "instructions": "Pattern: D  D U  D U  (or D  D  D). Start at 60 BPM on the metronome and play it on a muted or simple chord for two minutes. When it is clean, add 4 BPM. Goal over time: 96 BPM. Count 1 2 3. Start with a firm down on 1 and lighter strums on 2 and 3. A slow waltz feel suits moody, swaying songs."
+            },
+            {
+              "name": "Song work",
+              "minutes": 8,
+              "type": "song",
+              "songRef": "yesterday-is-here",
+              "instructions": "Play Yesterday Is Here all the way through twice at a steady tempo with a waltz or swing feel. Slow it down until it is clean, then play it three times in a row without stopping."
+            },
+            {
+              "name": "Cool-down: record yourself",
+              "minutes": 3,
+              "type": "cool-down",
+              "instructions": "Record about 30 to 60 seconds of what you worked on with your phone. Listen back once. Write down one thing that went well and one thing to fix next time."
+            }
+          ],
+          "totalMinutes": 26
+        },
+        {
+          "day": "Tuesday",
+          "kind": "practice",
+          "focus": "Second song and second strum",
+          "exercises": [
+            {
+              "name": "Warm-up",
+              "minutes": 3,
+              "type": "warm-up",
+              "instructions": "Shake out your hands and wrists. Run the 1-2-3-4 spider walk on each string, then play C, Am, F, G slowly as a loose warm-up, one strum each."
+            },
+            {
+              "name": "Chord-change drill: A7 to Bm",
+              "minutes": 6,
+              "type": "chord-change",
+              "drillRef": "a7-bm",
+              "instructions": "Do three one-minute rounds. Switch between the chords as many times as you can with every string ringing. Write down your best score. Target this week: 20 clean changes per minute."
+            },
+            {
+              "name": "Strumming drill: Basic fingerpicking (thumb, index, middle, ring)",
+              "minutes": 6,
+              "type": "strumming",
+              "drillRef": "fingerpick-basic",
+              "bpm": 50,
+              "instructions": "Pattern: P  i  m  a  m  i. Start at 50 BPM on the metronome and play it on a muted or simple chord for two minutes. When it is clean, add 4 BPM. Goal over time: 80 BPM. On a standard G-C-E-A ukulele, thumb takes the G (4th) string, index takes C (3rd), middle takes E (2nd), ring takes A (1st). Pick them in order up the strings, then back down, one string per count. Hold a chord shape the whole time and let the notes ring."
+            },
+            {
+              "name": "Song work",
+              "minutes": 8,
+              "type": "song",
+              "songRef": "hallelujah",
+              "instructions": "Play Hallelujah all the way through, trying one fingerpicked verse and one strummed verse. Slow it down until it is clean, then play it three times in a row without stopping."
+            },
+            {
+              "name": "Cool-down: record yourself",
+              "minutes": 3,
+              "type": "cool-down",
+              "instructions": "Record about 30 to 60 seconds of what you worked on with your phone. Listen back once. Write down one thing that went well and one thing to fix next time."
+            }
+          ],
+          "totalMinutes": 26
+        },
+        {
+          "day": "Wednesday",
+          "kind": "practice",
+          "focus": "Fingerpicking and chords",
+          "exercises": [
+            {
+              "name": "Warm-up",
+              "minutes": 3,
+              "type": "warm-up",
+              "instructions": "Shake out your hands and wrists. Run the 1-2-3-4 spider walk on each string, then play C, Am, F, G slowly as a loose warm-up, one strum each."
+            },
+            {
+              "name": "Chord-change drill: Am to E7",
+              "minutes": 6,
+              "type": "chord-change",
+              "drillRef": "am-e7",
+              "instructions": "Do three one-minute rounds. Switch between the chords as many times as you can with every string ringing. Write down your best score. Target this week: 30 clean changes per minute."
+            },
+            {
+              "name": "Strumming drill: Basic fingerpicking (thumb, index, middle, ring)",
+              "minutes": 6,
+              "type": "strumming",
+              "drillRef": "fingerpick-basic",
+              "bpm": 50,
+              "instructions": "Pattern: P  i  m  a  m  i. Start at 50 BPM on the metronome and play it on a muted or simple chord for two minutes. When it is clean, add 4 BPM. Goal over time: 80 BPM. On a standard G-C-E-A ukulele, thumb takes the G (4th) string, index takes C (3rd), middle takes E (2nd), ring takes A (1st). Pick them in order up the strings, then back down, one string per count. Hold a chord shape the whole time and let the notes ring."
+            },
+            {
+              "name": "Song work",
+              "minutes": 8,
+              "type": "song",
+              "songRef": "yesterday-is-here",
+              "instructions": "Play the first part of the song using the fingerpicking pattern from today's drill, even if it is slow. Slow it down until it is clean, then play it three times in a row without stopping."
+            },
+            {
+              "name": "Cool-down: record yourself",
+              "minutes": 3,
+              "type": "cool-down",
+              "instructions": "Record about 30 to 60 seconds of what you worked on with your phone. Listen back once. Write down one thing that went well and one thing to fix next time."
+            }
+          ],
+          "totalMinutes": 26
+        },
+        {
+          "day": "Thursday",
+          "kind": "practice",
+          "focus": "Trouble spots",
+          "exercises": [
+            {
+              "name": "Warm-up",
+              "minutes": 3,
+              "type": "warm-up",
+              "instructions": "Shake out your hands and wrists. Run the 1-2-3-4 spider walk on each string, then play C, Am, F, G slowly as a loose warm-up, one strum each."
+            },
+            {
+              "name": "Chord-change drill: D to A7",
+              "minutes": 4,
+              "type": "chord-change",
+              "drillRef": "d-a7",
+              "instructions": "Do three one-minute rounds. Switch between the chords as many times as you can with every string ringing. Write down your best score. Target this week: 30 clean changes per minute."
+            },
+            {
+              "name": "Chord-change drill: E7 to Am",
+              "minutes": 4,
+              "type": "chord-change",
+              "drillRef": "e7-am",
+              "instructions": "Do three one-minute rounds. Switch between the chords as many times as you can with every string ringing. Write down your best score. Target this week: 30 clean changes per minute."
+            },
+            {
+              "name": "Strumming drill: Basic fingerpicking (thumb, index, middle, ring)",
+              "minutes": 5,
+              "type": "strumming",
+              "drillRef": "fingerpick-basic",
+              "bpm": 50,
+              "instructions": "Pattern: P  i  m  a  m  i. Start at 50 BPM on the metronome and play it on a muted or simple chord for two minutes. When it is clean, add 4 BPM. Goal over time: 80 BPM. On a standard G-C-E-A ukulele, thumb takes the G (4th) string, index takes C (3rd), middle takes E (2nd), ring takes A (1st). Pick them in order up the strings, then back down, one string per count. Hold a chord shape the whole time and let the notes ring."
+            },
+            {
+              "name": "Song work",
+              "minutes": 6,
+              "type": "song",
+              "songRef": "hallelujah",
+              "instructions": "Pick the two hardest chord changes in the song and loop just those, slowly. Slow it down until it is clean, then play it three times in a row without stopping."
+            },
+            {
+              "name": "Cool-down: record yourself",
+              "minutes": 3,
+              "type": "cool-down",
+              "instructions": "Record about 30 to 60 seconds of what you worked on with your phone. Listen back once. Write down one thing that went well and one thing to fix next time."
+            }
+          ],
+          "totalMinutes": 25
+        },
+        {
+          "day": "Friday",
+          "kind": "practice",
+          "focus": "Run-through and push",
+          "exercises": [
+            {
+              "name": "Warm-up",
+              "minutes": 3,
+              "type": "warm-up",
+              "instructions": "Shake out your hands and wrists. Run the 1-2-3-4 spider walk on each string, then play C, Am, F, G slowly as a loose warm-up, one strum each."
+            },
+            {
+              "name": "Chord-change drill: G to Em",
+              "minutes": 4,
+              "type": "chord-change",
+              "drillRef": "g-em",
+              "instructions": "Do three one-minute rounds. Switch between the chords as many times as you can with every string ringing. Write down your best score. Target this week: 30 clean changes per minute."
+            },
+            {
+              "name": "Metronome push",
+              "minutes": 5,
+              "type": "strumming",
+              "instructions": "Pick today's favorite strum pattern. Play it for two clean minutes, add 4 BPM, and repeat. Stop when it gets messy and note the top clean BPM.",
+              "drillRef": "waltz"
+            },
+            {
+              "name": "Song work",
+              "minutes": 9,
+              "type": "song",
+              "songRef": "yesterday-is-here",
+              "instructions": "Play the whole song start to finish without stopping, even if you make mistakes. Keep going. Slow it down until it is clean, then play it three times in a row without stopping."
+            },
+            {
+              "name": "Ear challenge",
+              "minutes": 5,
+              "type": "ear-training",
+              "instructions": "Pick any song you love that has no chart. Hum the first note, find it on the ukulele, then try to find the first chord. Try Am, F, C and G as a first guess. A great exercise for songs you cannot find a chart for."
+            },
+            {
+              "name": "Cool-down: record yourself",
+              "minutes": 3,
+              "type": "cool-down",
+              "instructions": "Record about 30 to 60 seconds of what you worked on with your phone. Listen back once. Write down one thing that went well and one thing to fix next time."
+            }
+          ],
+          "totalMinutes": 29
+        },
+        {
+          "day": "Saturday",
+          "kind": "light",
+          "focus": "Play for fun",
+          "exercises": [
+            {
+              "name": "Warm-up",
+              "minutes": 3,
+              "type": "warm-up",
+              "instructions": "Open strings and a few easy chords. Nothing fancy."
+            },
+            {
+              "name": "Play for fun",
+              "minutes": 12,
+              "type": "free-play",
+              "instructions": "Play any songs from the list that you enjoy. If you like, record one polished take of your best song and keep it in your tracker."
+            }
+          ],
+          "totalMinutes": 15
+        },
+        {
+          "day": "Sunday",
+          "kind": "rest-review",
+          "focus": "Rest and review",
+          "exercises": [
+            {
+              "name": "Listen back",
+              "minutes": 5,
+              "type": "review",
+              "instructions": "Listen to this week's recordings. Pick one thing you are proud of and one thing to work on."
+            },
+            {
+              "name": "Update your tracker",
+              "minutes": 5,
+              "type": "review",
+              "instructions": "Record your scores. Compare this week's best one-minute changes and top clean BPM to week 1. Choose which song to keep polishing next."
+            },
+            {
+              "name": "Optional rest",
+              "minutes": 0,
+              "type": "rest",
+              "instructions": "No ukulele required. Rest your hands."
+            }
+          ],
+          "totalMinutes": 10
+        }
+      ]
+    }
+  ]
+}
