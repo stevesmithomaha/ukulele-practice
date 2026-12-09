@@ -1,0 +1,290 @@
+{
+  "note": "Targets are suggested starting goals for a typical player, not rules. A one-minute change score is how many clean chord changes you make in one minute, back and forth between two chords.",
+  "chordChangeDrill": {
+    "howTo": "Set a timer for 60 seconds. Switch between the two chords as many times as you can while every string rings clean. Count only clean changes. Write the score down. Go back for a second round and try to beat it.",
+    "pairs": [
+      {
+        "id": "am-f",
+        "chords": [
+          "Am",
+          "F"
+        ],
+        "level": "beginner",
+        "tip": "Keep your ring finger and middle finger moving together as one shape. The two shapes share the G string area, so travel the shortest way.",
+        "targets": {
+          "week1": 20,
+          "week2": 30,
+          "week3": 35,
+          "week4": 40
+        }
+      },
+      {
+        "id": "f-c",
+        "chords": [
+          "F",
+          "C"
+        ],
+        "level": "beginner",
+        "tip": "Land the ring finger on the A string 3rd fret as you leave F. Think of F and C as one small slide.",
+        "targets": {
+          "week1": 15,
+          "week2": 25,
+          "week3": 35,
+          "week4": 40
+        }
+      },
+      {
+        "id": "c-g",
+        "chords": [
+          "C",
+          "G"
+        ],
+        "level": "beginner",
+        "tip": "Anchor with the ring finger on the A string and pivot to the G shape. Aim for a clean ring on all four strings.",
+        "targets": {
+          "week1": 15,
+          "week2": 25,
+          "week3": 30,
+          "week4": 35
+        }
+      },
+      {
+        "id": "g-am",
+        "chords": [
+          "G",
+          "Am"
+        ],
+        "level": "beginner",
+        "tip": "Both shapes sit near the bottom of the neck. Lift only as high as you need, then drop together.",
+        "targets": {
+          "week1": 20,
+          "week2": 30,
+          "week3": 35,
+          "week4": 40
+        }
+      },
+      {
+        "id": "c-am",
+        "chords": [
+          "C",
+          "Am"
+        ],
+        "level": "beginner",
+        "tip": "Only one finger changes. Keep the ring finger planted on the A string and lift the others.",
+        "targets": {
+          "week1": 25,
+          "week2": 35,
+          "week3": 40,
+          "week4": 45
+        }
+      },
+      {
+        "id": "g-em",
+        "chords": [
+          "G",
+          "Em"
+        ],
+        "level": "beginner-intermediate",
+        "tip": "Em is a stretch for small hands. Try angling the hand slightly rather than reaching with the fingers.",
+        "targets": {
+          "week1": null,
+          "week2": 15,
+          "week3": 25,
+          "week4": 30
+        }
+      },
+      {
+        "id": "am-e7",
+        "chords": [
+          "Am",
+          "E7"
+        ],
+        "level": "intermediate",
+        "tip": "A common trouble spot. Practice the change in slow motion first, then speed up. E7 is a big shape, so set all the fingers down at once.",
+        "targets": {
+          "week1": null,
+          "week2": 10,
+          "week3": 20,
+          "week4": 30
+        }
+      },
+      {
+        "id": "e7-am",
+        "chords": [
+          "E7",
+          "Am"
+        ],
+        "level": "intermediate",
+        "tip": "Same pair, other direction. Many players find going back to Am easier, so do both directions every time.",
+        "targets": {
+          "week1": null,
+          "week2": 10,
+          "week3": 20,
+          "week4": 30
+        }
+      },
+      {
+        "id": "am-c-f-e7",
+        "chords": [
+          "Am",
+          "C",
+          "F",
+          "E7"
+        ],
+        "level": "intermediate",
+        "tip": "A four-chord loop common in moody minor-key songs. Count four beats per chord, then two beats, then one.",
+        "targets": {
+          "week1": null,
+          "week2": null,
+          "week3": 8,
+          "week4": 12
+        }
+      },
+      {
+        "id": "dsus2-d",
+        "chords": [
+          "Dsus2",
+          "D"
+        ],
+        "level": "beginner-intermediate",
+        "tip": "Add or remove one finger while the other two stay planted.",
+        "targets": {
+          "week1": null,
+          "week2": 20,
+          "week3": 30,
+          "week4": 35
+        }
+      },
+      {
+        "id": "d-a7",
+        "chords": [
+          "D",
+          "A7"
+        ],
+        "level": "intermediate",
+        "tip": "A7 is one finger. D uses three. Practice letting go of two fingers at once without losing time.",
+        "targets": {
+          "week1": null,
+          "week2": null,
+          "week3": 20,
+          "week4": 30
+        }
+      },
+      {
+        "id": "a7-bm",
+        "chords": [
+          "A7",
+          "Bm"
+        ],
+        "level": "intermediate",
+        "tip": "Bm often needs a barre or a stretch. Try the shape on its own for 30 seconds before adding the change.",
+        "targets": {
+          "week1": null,
+          "week2": null,
+          "week3": 10,
+          "week4": 20
+        }
+      }
+    ]
+  },
+  "strumPatterns": [
+    {
+      "id": "basic-4",
+      "name": "Down strums, four to the bar",
+      "pattern": "D  D  D  D",
+      "timeSignature": "4/4",
+      "level": "beginner",
+      "instructions": "One steady down strum on each beat. Count 1 2 3 4 out loud. Keep the wrist loose and let the nail or fingertips brush all four strings.",
+      "bpm": {
+        "start": 60,
+        "goal": 90
+      }
+    },
+    {
+      "id": "d-du-udu",
+      "name": "Island strum",
+      "pattern": "D  D U  U D U",
+      "timeSignature": "4/4",
+      "level": "beginner",
+      "instructions": "Count 1 2 & 3 & 4 &. Down on 1, down on 2, up on the & after 2, up on the & after 3, down on 4, up on the & after 4. Keep the hand moving down and up in a steady motion, and just miss the strings on beats you skip.",
+      "bpm": {
+        "start": 60,
+        "goal": 100
+      }
+    },
+    {
+      "id": "ddud-u-du",
+      "name": "Down down up up down up",
+      "pattern": "D D U U D U",
+      "timeSignature": "4/4 (six strums)",
+      "level": "beginner",
+      "instructions": "Say 'down, down, up, up, down, up'. Slow it way down first. Loop it until it feels automatic, then switch chords on the first down.",
+      "bpm": {
+        "start": 60,
+        "goal": 100
+      }
+    },
+    {
+      "id": "six-eight",
+      "name": "6/8 lilt",
+      "pattern": "D  -  U  D  -  U",
+      "timeSignature": "6/8",
+      "level": "beginner-intermediate",
+      "instructions": "Count 1 2 3 4 5 6 with two big beats of three. Down on 1, up on 3, down on 4, up on 6. Think 'rocking boat'. A flowing alternative is down on 1, up on 2, down on 4, up on 5. This is the feel most Hallelujah arrangements use.",
+      "bpm": {
+        "start": 50,
+        "goal": 70
+      },
+      "bpmNote": "Set the metronome to the main pulse, two big beats of three. Counting every one of the six eighth notes, that means roughly 3 times these numbers per minute."
+    },
+    {
+      "id": "waltz",
+      "name": "Waltz strum",
+      "pattern": "D  D U  D U  (or D  D  D)",
+      "timeSignature": "3/4",
+      "level": "beginner-intermediate",
+      "instructions": "Count 1 2 3. Start with a firm down on 1 and lighter strums on 2 and 3. A slow waltz feel suits moody, swaying songs.",
+      "bpm": {
+        "start": 60,
+        "goal": 96
+      }
+    },
+    {
+      "id": "triplet-swing",
+      "name": "Triplet swing",
+      "pattern": "D - U   D - U   D - U   D - U",
+      "timeSignature": "12/8",
+      "level": "intermediate",
+      "instructions": "Count 1-trip-let 2-trip-let 3-trip-let 4-trip-let. Strum down on each count number and up on the 'let'. Skip the middle 'trip' for a lazy, swaying feel. Good for slow bluesy or barroom ballads.",
+      "bpm": {
+        "start": 40,
+        "goal": 66
+      }
+    },
+    {
+      "id": "fingerpick-basic",
+      "name": "Basic fingerpicking (thumb, index, middle, ring)",
+      "pattern": "P  i  m  a  m  i",
+      "timeSignature": "4/4 or 6/8",
+      "level": "beginner-intermediate",
+      "instructions": "On a standard G-C-E-A ukulele, thumb takes the G (4th) string, index takes C (3rd), middle takes E (2nd), ring takes A (1st). Pick them in order up the strings, then back down, one string per count. Hold a chord shape the whole time and let the notes ring.",
+      "bpm": {
+        "start": 50,
+        "goal": 80
+      }
+    },
+    {
+      "id": "fingerpick-arpeggio",
+      "name": "Rolling arpeggio",
+      "pattern": "C  E  A  E  (strings 3-2-1-2)",
+      "timeSignature": "4/4",
+      "level": "beginner-intermediate",
+      "instructions": "Pick the C, E, A, then E strings in a repeating loop while holding one chord. This is a classic pattern to carry a quiet verse.",
+      "bpm": {
+        "start": 50,
+        "goal": 80
+      }
+    }
+  ],
+  "metronomeNote": "Start at the 'start' BPM. When you can play the pattern cleanly for two minutes in a row, add 4 BPM. Stop adding when it gets messy and go back down 6 BPM."
+}

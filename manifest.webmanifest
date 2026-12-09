@@ -1,0 +1,19 @@
+{
+  "name": "Ukulele Practice",
+  "short_name": "Uke Practice",
+  "description": "A free 4-week ukulele practice routine. Progress stays on your device.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3ecdf",
+  "theme_color": "#6f2c12",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
