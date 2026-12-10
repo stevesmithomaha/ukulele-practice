@@ -26,6 +26,7 @@ import {
 
 const STORAGE_KEY = "ukulele-practice-progress-v1";
 const PREFS_KEY = "ukulele-practice-prefs-v1";
+const GIFT_KEY = "ukulele-practice-gift-v1";
 
 const KIND_LABELS = {
   practice: "Practice",
@@ -53,6 +54,8 @@ let songs = null;
 let drills = null;
 let tips = "";
 let credits = "";
+let chords = null;
+let dedication = null;
 let progress = null;
 let prefs = null;
 let storageOn = false;
@@ -224,6 +227,10 @@ function parseRoute() {
     return { name: "drills" };
   }
   if (a === "progress") return { name: "progress" };
+  if (a === "demos") {
+    if ((b === "chord" || b === "strum") && c) return { name: "demos", focusKind: b, focusId: c };
+    return { name: "demos" };
+  }
   if (a === "tips") return { name: "tips" };
   if (a === "credits") return { name: "credits" };
   return { name: "missing" };
@@ -250,6 +257,7 @@ function navKey(route) {
   if (route.name === "song" || route.name === "songs") return "songs";
   if (route.name === "chord" || route.name === "strum" || route.name === "drills") return "drills";
   if (route.name === "progress") return "progress";
+  if (route.name === "demos") return "demos";
   if (route.name === "tips") return "tips";
   if (route.name === "credits") return "credits";
   return "";
@@ -645,6 +653,58 @@ function statusSelect(song, { label = "Song status", help = true } = {}) {
     </div>`;
 }
 
+function chordById(id) {
+  return ((chords && chords.chords) || []).find((chord) => chord.id === id) || null;
+}
+
+function chordByName(name) {
+  return ((chords && chords.chords) || []).find((chord) => chord.name === name) || null;
+}
+
+function chordIdsForLabel(label) {
+  const direct = chordByName(String(label).trim());
+  if (direct) return [direct.id];
+  const known = {
+    "E7 (some versions)": ["e7"],
+    "E (or E7)": ["e", "e7"],
+    "D, Dm or Dmaj7 (charts differ)": ["d", "dm", "dmaj7"],
+    "E4 (Esus4)": ["esus4"]
+  };
+  return known[label] || [];
+}
+
+function fretSummary(chord) {
+  const strings = (chords && chords.strings) || ["G", "C", "E", "A"];
+  const words = { 1: "index", 2: "middle", 3: "ring", 4: "pinky" };
+  return chord.frets.map((fret, index) => {
+    if (fret === 0) return `${strings[index]} open`;
+    return `${strings[index]} fret ${fret}, finger ${chord.fingers[index]} (${words[chord.fingers[index]] || ""})`;
+  }).join(". ");
+}
+
+function videoBlock(kind, id, label) {
+  const base = `media/demos/${kind}-${id}`;
+  return `<video class="demo-video" controls playsinline preload="none" poster="${base}.jpg" aria-label="Demo of ${esc(label)}"><source src="${base}.mp4" type="video/mp4">This browser cannot play the video.</video>`;
+}
+
+function demoDetails(kind, id, label) {
+  const chord = kind === "chord" ? chordById(id) : null;
+  const summary = chord ? `<p class="help">${esc(fretSummary(chord))}</p>` : "";
+  return `<details class="demo-fold"><summary>Play ${esc(label)} demo</summary>${summary}${videoBlock(kind, id, label)}</details>`;
+}
+
+function chordList(labels) {
+  if (!labels || !labels.length) return `<p>Chords: none listed</p>`;
+  const items = labels.map((label) => {
+    const plays = chordIdsForLabel(label).map((id) => {
+      const chord = chordById(id);
+      return chord ? demoDetails("chord", chord.id, chord.name) : "";
+    }).join("");
+    return `<li class="chord-chip"><span class="chord-name">${esc(label)}</span>${plays}</li>`;
+  }).join("");
+  return `<ul class="chord-list">${items}</ul>`;
+}
+
 function strumLine(song) {
   const note = song.strumNote ? `<p>${esc(song.strumNote)}</p>` : "";
   if (!song.strum) return `<h3>Strum</h3><p>Not listed</p>${note}`;
@@ -657,9 +717,7 @@ function strumLine(song) {
 
 function songArticle(song, heading) {
   const title = heading ? `<h1>${esc(song.title)}</h1>` : `<h2>${esc(song.title)}</h2>`;
-  const chords = song.chords && song.chords.length
-    ? `<ul class="chips">${song.chords.map((chord) => `<li>${esc(chord)}</li>`).join("")}</ul>`
-    : `<p>Chords: none listed</p>`;
+  const chordBlock = chordList(song.chords);
   const alt = song.altSource ? `<p>Also: ${externalLink(song.altSource.url, song.altSource.label)}</p>` : "";
   const sourceNote = song.sourceNote ? `<p>${esc(song.sourceNote)}</p>` : "";
   const @mysteriouskat = song.@mysteriouskatNote ? `<p>${esc(song.@mysteriouskatNote)}</p>` : "";
@@ -673,7 +731,7 @@ function songArticle(song, heading) {
       <p>Difficulty: ${esc(song.difficulty || "")}</p>
       ${flagHtml(song.chordsFlag)}
       <h3>Chords</h3>
-      ${chords}
+      ${chordBlock}
       ${strumLine(song)}
       <h3>Why it fits</h3>
       <p>${esc(song.reason || "")}</p>
@@ -748,6 +806,7 @@ function viewDrills() {
       <h2>Metronome</h2>
       ${metronomePanel({ note: drills.metronomeNote })}
     </section>
+    <p><a class="text-link" href="#/demos">Chord and strum demos</a></p>
     <h2>Chord changes</h2>
     <p>${esc(drills.chordChangeDrill.howTo)}</p>
     <div class="day-grid">${pairs}</div>
@@ -776,6 +835,10 @@ function viewChord(id) {
       <p>Level: ${esc(pair.level)}</p>
       <p>${esc(pair.tip)}</p>
       <p>${esc(drills.chordChangeDrill.howTo)}</p>
+      ${pair.chords.map((name) => {
+        const chord = chordByName(name);
+        return chord ? demoDetails("chord", chord.id, chord.name) : "";
+      }).join("")}
       <table>
         <caption>One-minute change targets</caption>
         <thead><tr><th scope="col">Week</th><th scope="col">Target</th></tr></thead>
@@ -803,6 +866,7 @@ function viewStrum(id) {
       <p>Level: ${esc(pattern.level)}</p>
       <p>Time: ${esc(pattern.timeSignature)}</p>
       <p class="pattern">${esc(pattern.pattern)}</p>
+      ${demoDetails("strum", pattern.id, pattern.name)}
       <p>${esc(pattern.instructions)}</p>
       <p>Start BPM: ${esc(String(pattern.bpm.start))}. Goal BPM: ${esc(String(pattern.bpm.goal))}.</p>
       ${note}
@@ -1015,6 +1079,33 @@ function viewProgress() {
     </section>`);
 }
 
+function viewDemos(focus) {
+  setTitle("Demos");
+  const note = chords && chords.note ? `<p>${esc(chords.note)}</p>` : "";
+  const chordCards = ((chords && chords.chords) || []).map((chord) => {
+    const jump = focus && focus.kind === "chord" && focus.id === chord.id;
+    return `<article class="card" id="demo-chord-${esc(chord.id)}"${jump ? ' data-jump tabindex="-1"' : ""}>
+      <h2>${esc(chord.name)}</h2>
+      <p>${esc(fretSummary(chord))}</p>
+      ${videoBlock("chord", chord.id, chord.name)}
+    </article>`;
+  }).join("");
+  const strumCards = drills.strumPatterns.map((pattern) => {
+    const jump = focus && focus.kind === "strum" && focus.id === pattern.id;
+    return `<article class="card" id="demo-strum-${esc(pattern.id)}"${jump ? ' data-jump tabindex="-1"' : ""}>
+      <h2>${esc(pattern.name)}</h2>
+      <p class="pattern">${esc(pattern.pattern)}</p>
+      ${videoBlock("strum", pattern.id, pattern.name)}
+    </article>`;
+  }).join("");
+  return page(`<h1>Demos</h1>
+    ${note}
+    <h2>Chords</h2>
+    ${chordCards}
+    <h2>Strums and fingerpicking</h2>
+    ${strumCards}`);
+}
+
 function viewTips() {
   setTitle("Tips");
   return page(`<article class="prose">${renderMarkdown(tips)}</article>`);
@@ -1022,8 +1113,11 @@ function viewTips() {
 
 function viewCredits() {
   setTitle("About");
+  const dedicationBlock = dedication
+    ? `<p class="dedication">${esc(dedication.message)}</p>`
+    : "";
   const callout = `<p class="callout">Inspired by <strong>@mysteriouskat</strong>, X handle <strong>@mysteriouskat</strong>. This app and plan are an independent, fan-made practice aid. It is not made by, approved by, or affiliated with @mysteriouskat.</p>`;
-  return page(`<article class="prose">${callout}${renderMarkdown(credits)}</article>`);
+  return page(`<article class="prose">${dedicationBlock}${callout}${renderMarkdown(credits)}</article>`);
 }
 
 function view(route) {
@@ -1046,6 +1140,8 @@ function view(route) {
       return viewStrum(route.id);
     case "progress":
       return viewProgress();
+    case "demos":
+      return viewDemos(route.focusKind ? { kind: route.focusKind, id: route.focusId } : null);
     case "tips":
       return viewTips();
     case "credits":
@@ -1618,6 +1714,15 @@ function bindOnce() {
     stopMetro();
     setStatus("Metronome off.");
   });
+  const gift = document.getElementById("gift");
+  const dismissGift = () => {
+    try { localStorage.setItem(GIFT_KEY, "1"); } catch (error) { /* The note still closes. */ }
+    if (gift.open) gift.close();
+  };
+  document.getElementById("gift-dismiss").addEventListener("click", dismissGift);
+  gift.addEventListener("close", () => {
+    try { localStorage.setItem(GIFT_KEY, "1"); } catch (error) { /* Already closed. */ }
+  });
   document.getElementById("now-timer-stop").addEventListener("click", () => {
     if (!clock.key) return;
     onTimerReset(clock.key, Math.round(clock.duration / 1000));
@@ -1639,18 +1744,37 @@ async function loadData() {
     if (!response.ok) throw new Error(url);
     return response.text();
   };
-  const [planData, songData, drillData, tipsText, creditsText] = await Promise.all([
+  const [planData, songData, drillData, chordData, dedicationData, tipsText, creditsText] = await Promise.all([
     loadJson("data/plan.json"),
     loadJson("data/songs.json"),
     loadJson("data/drills.json"),
+    loadJson("data/chords.json"),
+    loadJson("data/dedication.json"),
     loadText("data/tips.md"),
     loadText("data/credits.md")
   ]);
   plan = planData;
   songs = songData;
   drills = drillData;
+  chords = chordData;
+  dedication = dedicationData;
   tips = tipsText;
   credits = creditsText;
+}
+
+function maybeShowGift() {
+  if (!dedication || !dedication.message) return;
+  let seen = false;
+  try { seen = localStorage.getItem(GIFT_KEY) === "1"; } catch (error) { seen = true; }
+  if (seen) return;
+  const dialog = document.getElementById("gift");
+  document.getElementById("gift-title").textContent = dedication.headline || "";
+  document.getElementById("gift-message").textContent = dedication.message;
+  document.getElementById("gift-dismiss").textContent = dedication.dismiss || "Continue";
+  if (typeof dialog.showModal === "function" && !dialog.open) {
+    dialog.showModal();
+    document.getElementById("gift-dismiss").focus();
+  }
 }
 
 function registerSW() {
@@ -1669,6 +1793,7 @@ function init() {
     .then(() => {
       ready = true;
       render({ routeChange: true });
+      maybeShowGift();
       if (storageProblem) setStatus(storageProblem);
       registerSW();
     })

@@ -13,6 +13,7 @@ A free, static practice app for a beginner-to-intermediate 4-week ukulele routin
 - Time a session, and time a single exercise or a 60-second round.
 - Mark days and drills done, log one-minute-change counts and BPM, keep a streak, see a simple chart, and write notes for each day.
 - Export or import progress as a JSON file, or reset it after a confirmation.
+- Watch short demos of each chord shape and strumming pattern. The wording of the birthday note is in `data/dedication.json`.
 
 The plan is written for standard G-C-E-A tuning (soprano, concert, or tenor).
 
@@ -30,7 +31,9 @@ python3 -m http.server 8080
 
 Then visit http://localhost:8080/
 
-Content lives in `data/` (`plan.json`, `songs.json`, `drills.json`, `tips.md`, `credits.md`). The app renders those files as written.
+Content lives in `data/` (`plan.json`, `songs.json`, `drills.json`, `chords.json`, `dedication.json`, `tips.md`, `credits.md`). The app renders those files as written.
+
+Regenerate the demo videos with `python3 tools/render_demos.py` (needs Pillow, numpy, and ffmpeg).
 
 ## Deploy
 
