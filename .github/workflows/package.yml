@@ -39,6 +39,11 @@ jobs:
       - name: Install npm packages
         run: npm ci
 
+      - name: Apply private dedication
+        env:
+          DEDICATION_JSON: ${{ secrets.DEDICATION_JSON }}
+        run: node scripts/inject-dedication.mjs
+
       - name: Build NSIS installer
         run: npm run tauri build -- --bundles nsis
 
@@ -84,6 +89,11 @@ jobs:
 
       - name: Install npm packages
         run: npm ci
+
+      - name: Apply private dedication
+        env:
+          DEDICATION_JSON: ${{ secrets.DEDICATION_JSON }}
+        run: node scripts/inject-dedication.mjs
 
       - name: Build universal disk image
         run: npm run tauri build -- --target universal-apple-darwin --bundles dmg
@@ -140,6 +150,11 @@ jobs:
 
       - name: Install npm packages
         run: npm ci
+
+      - name: Apply private dedication
+        env:
+          DEDICATION_JSON: ${{ secrets.DEDICATION_JSON }}
+        run: node scripts/inject-dedication.mjs
 
       - name: Bundle the site and sync Capacitor
         run: npm run android:sync

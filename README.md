@@ -13,7 +13,7 @@ A free, static practice app for a beginner-to-intermediate 4-week ukulele routin
 - Time a session, and time a single exercise or a 60-second round.
 - Mark days and drills done, log one-minute-change counts and BPM, keep a streak, see a simple chart, and write notes for each day.
 - Export or import progress as a JSON file, or reset it after a confirmation.
-- Watch short demos of each chord shape and strumming pattern. The wording of the birthday note is in `data/dedication.json`.
+- Watch short demos of each chord shape and strumming pattern.
 
 The plan is written for standard G-C-E-A tuning (soprano, concert, or tenor).
 
@@ -38,6 +38,8 @@ Regenerate the demo videos with `python3 tools/render_demos.py` (needs Pillow, n
 ## Desktop and Android builds
 
 The website stays the static files at the repo root. Windows, macOS, and Android builds copy those same files (HTML, CSS, JavaScript, `data/`, demo videos, and icons) into the installer. The installed app does not download the site from GitHub. Chord-chart links in the song library still point at the public chart pages, so those links need a network connection. Practice, demos, and saved progress do not.
+
+`data/dedication.json` in the repository is empty, so the website shows no gift screen and no dedication on About. The packaging workflow, when the repository secret `DEDICATION_JSON` is set, writes that JSON into the copy that goes into the installers. The workflow does not print the secret.
 
 Build the shared bundle, then the shell you want. You need Node 24, and Rust 1.92 or newer for the desktop apps. Android also needs the Android SDK and JDK 21.
 
