@@ -64,6 +64,7 @@ button, a { touch-action: manipulation; }
   display: flex;
   align-items: center;
   justify-content: space-between;
+  flex-wrap: wrap;
   gap: 12px;
   padding: 8px 12px 8px 16px;
   background: var(--accent);
@@ -83,11 +84,58 @@ button, a { touch-action: manipulation; }
 .brand { min-width: 0; }
 .header-links { flex-shrink: 0; }
 
-@media (max-width: 380px) {
+@media (max-width: 520px) {
   .top { padding-left: 8px; padding-right: 4px; }
   .logo { width: 28px; height: 28px; }
   .brand { gap: 6px; font-size: 1rem; }
+  .header-links { width: 100%; justify-content: flex-end; }
   .header-links a { padding: 0 8px; }
+}
+
+.dedication {
+  font-size: 1.15rem;
+  background: #fff6e8;
+  border: 2px solid #8a5a12;
+  border-radius: 16px;
+  padding: 12px 14px;
+}
+
+.chord-list { list-style: none; padding: 0; margin: 0; }
+.chord-chip { margin: 0 0 10px; }
+.chord-name { font-weight: 700; }
+.demo-fold { margin-top: 6px; }
+.demo-video {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+  background: #1f1814;
+  margin-top: 8px;
+}
+
+#gift { position: relative; overflow: hidden; }
+#gift h2, #gift p, #gift .btn { position: relative; z-index: 1; }
+#gift h2 { font-family: Georgia, "Iowan Old Style", Palatino, serif; margin-top: 0; }
+.confetti { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+.confetti span {
+  position: absolute;
+  top: -16px;
+  width: 8px;
+  height: 14px;
+  border-radius: 2px;
+  animation: gift-fall 2.8s linear infinite;
+}
+.confetti span:nth-child(1) { left: 8%; background: #6f2c12; }
+.confetti span:nth-child(2) { left: 20%; background: #c4a574; animation-delay: 0.4s; }
+.confetti span:nth-child(3) { left: 34%; background: #14532d; animation-delay: 0.8s; }
+.confetti span:nth-child(4) { left: 48%; background: #8a5a12; animation-delay: 0.2s; }
+.confetti span:nth-child(5) { left: 62%; background: #6f2c12; animation-delay: 1s; }
+.confetti span:nth-child(6) { left: 74%; background: #c4a574; animation-delay: 0.6s; }
+.confetti span:nth-child(7) { left: 84%; background: #14532d; animation-delay: 1.2s; }
+.confetti span:nth-child(8) { left: 92%; background: #8a5a12; animation-delay: 0.3s; }
+@keyframes gift-fall {
+  from { transform: translateY(-10px) rotate(0deg); }
+  to { transform: translateY(240px) rotate(160deg); }
 }
 
 .header-links { display: flex; gap: 4px; }
@@ -510,6 +558,7 @@ dialog::backdrop { background: rgba(36, 28, 20, 0.55); }
 
 @media (prefers-reduced-motion: reduce) {
   * { scroll-behavior: auto !important; }
+  .confetti span { animation: none; opacity: 0.35; }
 }
 
 @media (prefers-contrast: more) {
