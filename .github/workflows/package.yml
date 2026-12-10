@@ -45,7 +45,16 @@ jobs:
         run: node scripts/inject-dedication.mjs
 
       - name: Build NSIS installer
-        run: npm run tauri build -- --bundles nsis
+        shell: bash
+        run: |
+          for attempt in 1 2 3; do
+            if npm run tauri build -- --bundles nsis; then
+              exit 0
+            fi
+            echo "NSIS bundle attempt ${attempt} failed"
+            sleep 20
+          done
+          exit 1
 
       - name: Name the installer
         shell: pwsh
