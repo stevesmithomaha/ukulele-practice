@@ -1111,10 +1111,16 @@ function viewTips() {
   return page(`<article class="prose">${renderMarkdown(tips)}</article>`);
 }
 
+function dedicationMessage() {
+  const message = dedication && typeof dedication.message === "string" ? dedication.message.trim() : "";
+  return message;
+}
+
 function viewCredits() {
   setTitle("About");
-  const dedicationBlock = dedication
-    ? `<p class="dedication">${esc(dedication.message)}</p>`
+  const message = dedicationMessage();
+  const dedicationBlock = message
+    ? `<p class="dedication">${esc(message)}</p>`
     : "";
   const callout = `<p class="callout">Inspired by <strong>Katherine Brodsky</strong>, X handle <strong>@mysteriouskat</strong>. This app and plan are an independent, fan-made practice aid. It is not made by, approved by, or affiliated with Katherine Brodsky.</p>`;
   return page(`<article class="prose">${dedicationBlock}${callout}${renderMarkdown(credits)}</article>`);
@@ -1763,7 +1769,7 @@ async function loadData() {
 }
 
 function maybeShowGift() {
-  if (!dedication || !dedication.message) return;
+  if (!dedicationMessage()) return;
   let seen = false;
   try { seen = localStorage.getItem(GIFT_KEY) === "1"; } catch (error) { seen = true; }
   if (seen) return;
