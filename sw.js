@@ -1,4 +1,4 @@
-const CACHE = "ukulele-practice-v1";
+const CACHE = "ukulele-practice-v2";
 
 const FILES = [
   "./",
@@ -12,7 +12,9 @@ const FILES = [
   "./data/songs.json",
   "./data/drills.json",
   "./data/tips.md",
-  "./data/credits.md"
+  "./data/credits.md",
+  "./data/dedication.json",
+  "./data/chords.json"
 ];
 
 self.addEventListener("install", (event) => {
