@@ -60,7 +60,8 @@ jobs:
 
   macos:
     name: macOS disk image
-    runs-on: macos-latest
+    runs-on: macos-14
+    timeout-minutes: 90
     steps:
       - name: Checkout
         uses: actions/checkout@v4
