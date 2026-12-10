@@ -35,6 +35,44 @@ Content lives in `data/` (`plan.json`, `songs.json`, `drills.json`, `chords.json
 
 Regenerate the demo videos with `python3 tools/render_demos.py` (needs Pillow, numpy, and ffmpeg).
 
+## Desktop and Android builds
+
+The website stays the static files at the repo root. Windows, macOS, and Android builds copy those same files (HTML, CSS, JavaScript, `data/`, demo videos, and icons) into the installer. The installed app does not download the site from GitHub. Chord-chart links in the song library still point at the public chart pages, so those links need a network connection. Practice, demos, and saved progress do not.
+
+Build the shared bundle, then the shell you want. You need Node 24, and Rust 1.92 or newer for the desktop apps. Android also needs the Android SDK and JDK 21.
+
+```bash
+npm ci
+npm run bundle
+```
+
+Windows (NSIS installer, current user, no admin prompt):
+
+```bash
+npm run tauri build -- --bundles nsis
+```
+
+The installer is under `src-tauri/target/release/bundle/nsis/`. Windows SmartScreen may say the publisher is unknown because the installer is not signed. Choose More info, then Run anyway.
+
+macOS universal disk image (Apple silicon and Intel):
+
+```bash
+rustup target add aarch64-apple-darwin x86_64-apple-darwin
+npm run tauri build -- --target universal-apple-darwin --bundles dmg
+```
+
+The `.dmg` is under `src-tauri/target/universal-apple-darwin/release/bundle/dmg/`. The app is not signed or notarized. The first time you open it, Control-click (or right-click) the app and choose Open, then Open again. If macOS still blocks it, use System Settings, Privacy & Security, and Open Anyway.
+
+Android debug APK (debug key, not Play Store):
+
+```bash
+npm run android:debug
+```
+
+The APK is `android/app/build/outputs/apk/debug/app-debug.apk`. On the phone, allow install from unknown apps for the Files or Chrome app you use to open the APK, then tap the file and install.
+
+GitHub Actions workflow `.github/workflows/package.yml` builds all three on a push to `cursor/desktop-android-builds-6bad` and when someone runs it by hand. The installers are workflow artifacts for that run, not a public GitHub Release.
+
 ## Deploy
 
 GitHub Actions publishes the static files to GitHub Pages on every push to `main`. The workflow is `.github/workflows/pages.yml`. In the repository settings, Pages should use **GitHub Actions** as the source, not a branch deploy.

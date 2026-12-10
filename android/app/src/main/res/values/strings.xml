@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Ukulele Practice</string>
+    <string name="title_activity_main">Ukulele Practice</string>
+    <string name="package_name">com.stevesmithomaha.ukulelepractice</string>
+    <string name="custom_url_scheme">com.stevesmithomaha.ukulelepractice</string>
+</resources>

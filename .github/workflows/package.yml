@@ -1,0 +1,158 @@
+name: Package desktop and Android
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - cursor/desktop-android-builds-6bad
+
+permissions:
+  contents: read
+  actions: write
+
+concurrency:
+  group: package-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  windows:
+    name: Windows installer
+    runs-on: windows-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Setup Rust
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Cache Rust
+        uses: swatinem/rust-cache@v2
+        with:
+          workspaces: src-tauri
+
+      - name: Install npm packages
+        run: npm ci
+
+      - name: Build NSIS installer
+        run: npm run tauri build -- --bundles nsis
+
+      - name: Name the installer
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force -Path out | Out-Null
+          $installer = Get-ChildItem -Path src-tauri/target/release/bundle/nsis -Filter *-setup.exe | Select-Object -First 1
+          if (-not $installer) { throw "NSIS installer was not produced" }
+          Copy-Item $installer.FullName out/UkulelePractice-Windows-setup.exe
+
+      - name: Upload Windows installer
+        uses: actions/upload-artifact@v4
+        with:
+          name: UkulelePractice-Windows-setup
+          path: out/UkulelePractice-Windows-setup.exe
+          if-no-files-found: error
+          retention-days: 14
+
+  macos:
+    name: macOS disk image
+    runs-on: macos-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Setup Rust
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-apple-darwin,x86_64-apple-darwin
+
+      - name: Cache Rust
+        uses: swatinem/rust-cache@v2
+        with:
+          workspaces: src-tauri
+
+      - name: Install npm packages
+        run: npm ci
+
+      - name: Build universal disk image
+        run: npm run tauri build -- --target universal-apple-darwin --bundles dmg
+
+      - name: Name the disk image
+        run: |
+          mkdir -p out
+          dmg=$(find src-tauri/target -path '*bundle/dmg/*.dmg' -print | head -n 1)
+          if [ -z "$dmg" ]; then
+            echo "DMG was not produced"
+            find src-tauri/target -type f | head -n 50
+            exit 1
+          fi
+          cp "$dmg" out/UkulelePractice-mac.dmg
+
+      - name: Upload macOS disk image
+        uses: actions/upload-artifact@v4
+        with:
+          name: UkulelePractice-mac
+          path: out/UkulelePractice-mac.dmg
+          if-no-files-found: error
+          retention-days: 14
+
+  android:
+    name: Android APK
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Setup Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - name: Setup Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Install Android SDK packages
+        run: |
+          yes | sdkmanager --licenses >/dev/null || true
+          sdkmanager --install "platform-tools" "platforms;android-37"
+          sdkmanager --install "build-tools;37.0.0" || sdkmanager --install "build-tools;36.0.0"
+
+      - name: Install npm packages
+        run: npm ci
+
+      - name: Bundle the site and sync Capacitor
+        run: npm run android:sync
+
+      - name: Build debug APK
+        working-directory: android
+        run: chmod +x gradlew && ./gradlew assembleDebug --no-daemon
+
+      - name: Name the APK
+        run: |
+          mkdir -p out
+          cp android/app/build/outputs/apk/debug/app-debug.apk out/UkulelePractice-android.apk
+
+      - name: Upload Android APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: UkulelePractice-android
+          path: out/UkulelePractice-android.apk
+          if-no-files-found: error
+          retention-days: 14

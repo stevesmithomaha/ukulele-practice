@@ -1,0 +1,10 @@
+node_modules/
+dist/
+src-tauri/target/
+src-tauri/gen/
+android/app/build/
+android/.gradle/
+android/local.properties
+android/captures/
+*.apk
+.DS_Store

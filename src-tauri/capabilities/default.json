@@ -1,0 +1,6 @@
+{
+  "identifier": "default",
+  "description": "Local window for the bundled practice app.",
+  "windows": ["main"],
+  "permissions": ["core:default"]
+}
