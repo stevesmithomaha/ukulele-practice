@@ -2,7 +2,6 @@
   "note": "Chords marked 'standard_arrangement' come from public ukulele or guitar charts and are common versions, not necessarily what any particular performer plays. Charts differ, so use them as a starting point and adjust to your voice. Chord names are what matter: standard G-C-E-A ukulele shapes apply. Source links were opened and loaded in December 2026.",
   "chordsSourceFlags": {
     "standard_arrangement": "Chords taken from a public chart for a standard arrangement.",
-    "confirmed_by_@mysteriouskat": "Chords stated by @mysteriouskat in her own words.",
     "not_published": "No public chord chart found; work out by ear."
   },
   "favorites": [
@@ -33,7 +32,7 @@
         "label": "Jon Michael Swift, Hallelujah ukulele lesson",
         "url": "https://jonmichaelswift.com/lessons/video-lesson-library/the-songwriters-grooves-project/the-super-simple-strumming-series-for-ukulele/hallelujah-ukulele-lesson/"
       },
-      "@mysteriouskatNote": "@mysteriouskat posted a video titled 'Hallelujah' on Nov 23, 2026. In a Nov 17 reply she told a follower that Jeff Buckley's Hallelujah is one she 'can actually play'. She did not say which chords or strum she uses."
+      "sourceNote": "Public chart. Not a claim about what @mysteriouskat plays."
     },
     {
       "id": "yesterday-is-here",
@@ -57,25 +56,25 @@
         "label": "Guitaretab, Yesterday Is Here (guitar chart, same chord names)",
         "url": "https://www.guitaretab.com/t/tom-waits/118582.html"
       },
-      "@mysteriouskatNote": "@mysteriouskat posted her cover on Nov 17, 2026, calling it 'a work-in-progress'. She did not say which chords she plays."
+      "sourceNote": "Public chart. Not a claim about what @mysteriouskat plays."
     },
     {
       "id": "im-a-contradiction",
       "title": "I'm a Contradiction",
-      "artist": "@mysteriouskat (original)",
+      "artist": "@mysteriouskat",
       "favorite": true,
       "key": null,
       "chords": [],
       "strum": null,
       "strumNote": "No chords or strum pattern have been published that we could find.",
       "difficulty": "unknown",
-      "reason": "An original song by @mysteriouskat. A good chance to practice working a song out by ear.",
+      "reason": "A song by @mysteriouskat. A chance to practice working a song out by ear.",
       "chordsFlag": "not_published",
       "source": {
-        "label": "@mysteriouskat's post on X",
+        "label": "Post by @mysteriouskat",
         "url": "https://x.com/mysteriouskat/status/2124928785862840327"
       },
-      "@mysteriouskatNote": "@mysteriouskat posted the song on Nov 23, 2026 as an original. No chords were given in the post or in the replies we read. Try finding the key by humming the first note, then test chords one at a time. Common starting points for a minor-leaning song are Am, F, C and G, but that is a guess for ear training, not her actual chords."
+      "sourceNote": "A song by @mysteriouskat. No chords were published. Common starting points for a minor-leaning song are Am, F, C and G, but that is a guess for ear training, not the songwriter's chords."
     }
   ],
   "similar": [
