@@ -1,0 +1,12 @@
+{
+  "appId": "com.stevesmithomaha.ukulelepractice",
+  "appName": "Ukulele Practice",
+  "webDir": "dist",
+  "android": {
+    "allowMixedContent": false
+  },
+  "server": {
+    "androidScheme": "https",
+    "allowNavigation": []
+  }
+}

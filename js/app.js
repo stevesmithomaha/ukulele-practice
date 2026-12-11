@@ -720,7 +720,6 @@ function songArticle(song, heading) {
   const chordBlock = chordList(song.chords);
   const alt = song.altSource ? `<p>Also: ${externalLink(song.altSource.url, song.altSource.label)}</p>` : "";
   const sourceNote = song.sourceNote ? `<p>${esc(song.sourceNote)}</p>` : "";
-  const @mysteriouskat = song.@mysteriouskatNote ? `<p>${esc(song.@mysteriouskatNote)}</p>` : "";
   const favorite = song.favorite ? `<p class="pill">Favorite</p>` : "";
   const source = song.source ? `<p>Source: ${externalLink(song.source.url, song.source.label)}</p>` : "";
   return `<article class="card song-card"${heading ? ' data-jump tabindex="-1"' : ""}>
@@ -738,7 +737,6 @@ function songArticle(song, heading) {
       ${source}
       ${alt}
       ${sourceNote}
-      ${@mysteriouskat}
       ${statusSelect(song)}
     </article>`;
 }
@@ -1111,12 +1109,18 @@ function viewTips() {
   return page(`<article class="prose">${renderMarkdown(tips)}</article>`);
 }
 
+function dedicationMessage() {
+  const message = dedication && typeof dedication.message === "string" ? dedication.message.trim() : "";
+  return message;
+}
+
 function viewCredits() {
   setTitle("About");
-  const dedicationBlock = dedication
-    ? `<p class="dedication">${esc(dedication.message)}</p>`
+  const message = dedicationMessage();
+  const dedicationBlock = message
+    ? `<p class="dedication">${esc(message)}</p>`
     : "";
-  const callout = `<p class="callout">Inspired by <strong>@mysteriouskat</strong>, X handle <strong>@mysteriouskat</strong>. This app and plan are an independent, fan-made practice aid. It is not made by, approved by, or affiliated with @mysteriouskat.</p>`;
+  const callout = `<p class="callout">Inspired by <strong>@mysteriouskat</strong>. This app and plan are an independent, fan-made practice aid. It is not made by, approved by, or affiliated with @mysteriouskat.</p>`;
   return page(`<article class="prose">${dedicationBlock}${callout}${renderMarkdown(credits)}</article>`);
 }
 
@@ -1763,7 +1767,7 @@ async function loadData() {
 }
 
 function maybeShowGift() {
-  if (!dedication || !dedication.message) return;
+  if (!dedicationMessage()) return;
   let seen = false;
   try { seen = localStorage.getItem(GIFT_KEY) === "1"; } catch (error) { seen = true; }
   if (seen) return;

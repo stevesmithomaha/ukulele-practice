@@ -1,30 +1,18 @@
 # Credits and what we could and could not verify
 
 ## Who this was inspired by
-**@mysteriouskat**, X handle **@mysteriouskat** (https://x.com/mysteriouskat). Writer and journalist who posts ukulele videos of covers and originals.
 
-Her post linked by the app's owner: "I'm a Contradiction" (original song), posted Nov 23, 2026: https://x.com/mysteriouskat/status/2124928785862840327
+Inspired by **@mysteriouskat** (https://x.com/mysteriouskat).
 
 This app and plan are an independent, fan-made practice aid. It is not made by, approved by, or affiliated with @mysteriouskat. The songs belong to their writers.
 
-## What she said (her own posts and replies on X)
-All quotes are as she wrote them, dates are the posting dates in 2026.
-
-- Nov 17: "Okay, I've got another song on the ukulele for y'all. I'm a work-in-progress. One day I'll master it. 'Yesterday is Here' by Mr. Tom Waits." (video post)
-- Nov 17, in a reply: "Jeff Buckley is even better. Hallelujah I can actually play." In another reply in the same thread she said something "seems doable but one note is going to be tricky for me to nail". The post she was replying to is not visible in the data we read, so we do not know which song she meant.
-- Nov 23: "Hallelujah." (video post). Replies to this post asked whether she is left-handed. She answered that she strums with her right hand and was told as a child she tried to use her left but was taught to use her right.
-- Nov 23: "I'm a Contradiction" (original song) (video post).
-- Dec 3: "Spent some time today learning new songs for the ukulele. Some I physically can't do because my fingers cant reach the frets. Do I havr unusually short fingers? So it took some effort to find the ones I can. Time goes by quickly when I'm practicing."
-- Dec 3, in a reply to a follower: "I'm really struggling to do certain chords which eliminates songs I'd like to be able to play."
-
-A follower replied to the Dec 3 post with a general tip for short fingers: change the angle of the hand, sometimes moving the hand back rather than stretching forward, and try different fingerings. That tip is from the follower, not from @mysteriouskat. It is used in tips.md as general advice.
+"I'm a Contradiction" is a song by @mysteriouskat: https://x.com/mysteriouskat/status/2124928785862840327
 
 ## What we could not verify
-- **Her practice or "rustiness" video.** We searched her posts and replies and found no video or caption about practicing, getting rusty, or shaking off rust. The closest things are her Dec 3 text posts above. The tips in tips.md are general advice, not her words, apart from what is quoted above.
-- **The chords she plays on camera.** We cannot watch videos, and she did not list chords in her captions or replies. Chords in songs.json are from public charts of standard arrangements, or the chart's suggested chords, and are flagged accordingly. They are not confirmed as what she plays.
-- **Her strumming patterns.** She did not describe them in text. Strum patterns in songs.json and drills.json are suggested practice patterns, not hers.
-- **Which version of "Hallelujah" she plays.** Her Nov 17 reply mentions Jeff Buckley's version, but her Nov 23 post is titled only "Hallelujah."
-- **Chords for "I'm a Contradiction."** It is her original and we found no published chords. songs.json marks it as not published. Work it out by ear.
+
+- Chord charts in the song library are public charts of standard arrangements, or are marked not published. They are not a claim about what @mysteriouskat plays.
+- Strum patterns are suggested practice patterns.
+- No public chord chart was found for "I'm a Contradiction", a song by @mysteriouskat. Work it out by ear.
 
 ## Chord and tab sources (all opened and loaded in December 2026)
 - Hallelujah: UkuTabs (https://ukutabs.com/l/leonard-cohen/hallelujah/) and a Jon Michael Swift lesson page (https://jonmichaelswift.com/lessons/video-lesson-library/the-songwriters-grooves-project/the-super-simple-strumming-series-for-ukulele/hallelujah-ukulele-lesson/)

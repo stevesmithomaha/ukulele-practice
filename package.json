@@ -1,0 +1,21 @@
+{
+  "name": "ukulele-practice",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Offline Windows, macOS, and Android shells for the Ukulele Practice site.",
+  "scripts": {
+    "bundle": "node scripts/bundle-web.mjs",
+    "tauri": "tauri",
+    "desktop": "tauri build",
+    "android:sync": "npm run bundle && cap sync android",
+    "android:debug": "npm run android:sync && cd android && ./gradlew assembleDebug"
+  },
+  "dependencies": {
+    "@capacitor/android": "9.1.1",
+    "@capacitor/core": "9.1.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "9.1.1",
+    "@tauri-apps/cli": "2.13.0"
+  }
+}

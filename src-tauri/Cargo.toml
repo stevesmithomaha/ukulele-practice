@@ -1,0 +1,24 @@
+[package]
+name = "ukulele-practice"
+version = "1.0.0"
+description = "Ukulele Practice"
+authors = ["Steve"]
+edition = "2021"
+rust-version = "1.92"
+
+[lib]
+name = "ukulele_practice_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2.8.0", features = [] }
+
+[dependencies]
+tauri = { version = "2.13.0", features = [] }
+
+[profile.release]
+panic = "abort"
+codegen-units = 1
+lto = true
+opt-level = "s"
+strip = true
