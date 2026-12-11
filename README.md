@@ -81,6 +81,6 @@ GitHub Actions publishes the static files to GitHub Pages on every push to `main
 
 ## Credits
 
-This is a fan-made practice aid inspired by Katherine Brodsky (@mysteriouskat). It is not made by, approved by, or affiliated with her. The songs belong to their writers.
+This is a fan-made practice aid inspired by @mysteriouskat. It is not made by, approved by, or affiliated with @mysteriouskat. The songs belong to their writers.
 
 Chord names come from public charts of standard arrangements, or are marked not published. Charts differ, so treat them as a starting point. Quotes, sources, and what could not be verified are in `data/credits.md` and on the About page.

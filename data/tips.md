@@ -38,5 +38,5 @@ Drills build skill, songs build joy. Always end the session with a few minutes o
 ## 12. Rest is part of the plan
 Take a light day and a review day each week. Your hands need recovery, and your skills settle in while you rest.
 
-## Inspired by a real player's words
-Katherine Brodsky, a writer who shares her ukulele learning on X, wrote that time goes by quickly when she is practicing, and that some songs were out of reach because her fingers could not reach certain frets, so she looked for songs she could play. See credits.md for exactly what she said and what we could not verify.
+## Credit
+Inspired by @mysteriouskat.

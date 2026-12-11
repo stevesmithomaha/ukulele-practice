@@ -720,7 +720,6 @@ function songArticle(song, heading) {
   const chordBlock = chordList(song.chords);
   const alt = song.altSource ? `<p>Also: ${externalLink(song.altSource.url, song.altSource.label)}</p>` : "";
   const sourceNote = song.sourceNote ? `<p>${esc(song.sourceNote)}</p>` : "";
-  const katherine = song.katherineNote ? `<p>${esc(song.katherineNote)}</p>` : "";
   const favorite = song.favorite ? `<p class="pill">Favorite</p>` : "";
   const source = song.source ? `<p>Source: ${externalLink(song.source.url, song.source.label)}</p>` : "";
   return `<article class="card song-card"${heading ? ' data-jump tabindex="-1"' : ""}>
@@ -738,7 +737,6 @@ function songArticle(song, heading) {
       ${source}
       ${alt}
       ${sourceNote}
-      ${katherine}
       ${statusSelect(song)}
     </article>`;
 }
@@ -1122,7 +1120,7 @@ function viewCredits() {
   const dedicationBlock = message
     ? `<p class="dedication">${esc(message)}</p>`
     : "";
-  const callout = `<p class="callout">Inspired by <strong>Katherine Brodsky</strong>, X handle <strong>@mysteriouskat</strong>. This app and plan are an independent, fan-made practice aid. It is not made by, approved by, or affiliated with Katherine Brodsky.</p>`;
+  const callout = `<p class="callout">Inspired by <strong>@mysteriouskat</strong>. This app and plan are an independent, fan-made practice aid. It is not made by, approved by, or affiliated with @mysteriouskat.</p>`;
   return page(`<article class="prose">${dedicationBlock}${callout}${renderMarkdown(credits)}</article>`);
 }
 
