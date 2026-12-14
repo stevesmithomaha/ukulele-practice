@@ -13,7 +13,7 @@ A free, static practice app for a beginner-to-intermediate 4-week ukulele routin
 - Time a session, and time a single exercise or a 60-second round.
 - Mark days and drills done, log one-minute-change counts and BPM, keep a streak, see a simple chart, and write notes for each day.
 - Export or import progress as a JSON file, or reset it after a confirmation.
-- Watch short demos of each chord shape and strumming pattern.
+- Watch a short video inside the chord or strum lesson it demonstrates.
 
 The plan is written for standard G-C-E-A tuning (soprano, concert, or tenor).
 
@@ -81,6 +81,6 @@ GitHub Actions publishes the static files to GitHub Pages on every push to `main
 
 ## Credits
 
-This is a fan-made practice aid inspired by @mysteriouskat. It is not made by, approved by, or affiliated with @mysteriouskat. The songs belong to their writers.
+Songs by @mysteriouskat. This app is an independent fan-made practice aid.
 
 Chord names come from public charts of standard arrangements, or are marked not published. Charts differ, so treat them as a starting point. Quotes, sources, and what could not be verified are in `data/credits.md` and on the About page.

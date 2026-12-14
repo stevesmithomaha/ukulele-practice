@@ -1,18 +1,6 @@
-# Credits and what we could and could not verify
+# Credits
 
-## Who this was inspired by
-
-Inspired by **@mysteriouskat** (https://x.com/mysteriouskat).
-
-This app and plan are an independent, fan-made practice aid. It is not made by, approved by, or affiliated with @mysteriouskat. The songs belong to their writers.
-
-"I'm a Contradiction" is a song by @mysteriouskat: https://x.com/mysteriouskat/status/2124928785862840327
-
-## What we could not verify
-
-- Chord charts in the song library are public charts of standard arrangements, or are marked not published. They are not a claim about what @mysteriouskat plays.
-- Strum patterns are suggested practice patterns.
-- No public chord chart was found for "I'm a Contradiction", a song by @mysteriouskat. Work it out by ear.
+Inspired by @mysteriouskat
 
 ## Chord and tab sources (all opened and loaded in December 2026)
 - Hallelujah: UkuTabs (https://ukutabs.com/l/leonard-cohen/hallelujah/) and a Jon Michael Swift lesson page (https://jonmichaelswift.com/lessons/video-lesson-library/the-songwriters-grooves-project/the-super-simple-strumming-series-for-ukulele/hallelujah-ukulele-lesson/)

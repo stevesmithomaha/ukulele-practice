@@ -1,4 +1,4 @@
-const CACHE = "ukulele-practice-v3";
+const CACHE = "ukulele-practice-v4";
 
 const FILES = [
   "./",

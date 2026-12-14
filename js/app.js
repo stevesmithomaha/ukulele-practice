@@ -200,7 +200,7 @@ function storageBanner() {
 }
 
 function page(inner) {
-  return `${storageBanner()}${inner}<p class="site-footer"><a href="#/credits">Fan-made, inspired by @mysteriouskat. Not affiliated.</a></p>`;
+  return `${storageBanner()}${inner}<p class="site-footer"><a href="#/credits">Songs by @mysteriouskat.</a></p>`;
 }
 
 function parseRoute() {
@@ -227,10 +227,7 @@ function parseRoute() {
     return { name: "drills" };
   }
   if (a === "progress") return { name: "progress" };
-  if (a === "demos") {
-    if ((b === "chord" || b === "strum") && c) return { name: "demos", focusKind: b, focusId: c };
-    return { name: "demos" };
-  }
+  if (a === "demos") return { name: "demos", focusKind: b || "", focusId: c || "" };
   if (a === "tips") return { name: "tips" };
   if (a === "credits") return { name: "credits" };
   return { name: "missing" };
@@ -257,7 +254,6 @@ function navKey(route) {
   if (route.name === "song" || route.name === "songs") return "songs";
   if (route.name === "chord" || route.name === "strum" || route.name === "drills") return "drills";
   if (route.name === "progress") return "progress";
-  if (route.name === "demos") return "demos";
   if (route.name === "tips") return "tips";
   if (route.name === "credits") return "credits";
   return "";
@@ -462,6 +458,7 @@ function exerciseCard(ex, index, iso) {
       <p>${esc(ex.instructions || "")}</p>
       ${drillAnchor(ex)}
       ${songAnchor(ex)}
+      ${lessonMediaForDrill(ex.drillRef)}
       ${score}
       ${timers.join("")}
       <button type="button" class="btn ${record.done ? "btn-done" : "btn-secondary"}" data-action="toggle-exercise" data-date="${esc(iso)}" data-index="${index}" aria-pressed="${record.done ? "true" : "false"}">${record.done ? "Done" : "Mark done"}</button>
@@ -541,7 +538,7 @@ function viewToday() {
       <p>Today is before week 1. Week 1 starts Monday, ${esc(formatLong(monday))}.</p>
       ${startDateCard(true)}
       <p><a class="text-link" href="#/plan/1">Preview week 1</a></p>
-      <p><a class="text-link" href="#/drills">Practice drills anyway</a></p>`);
+      <p><a class="text-link" href="#/drills">Open the lessons</a></p>`);
   }
   if (slot.weekIndex > 3) {
     const end = slotIso(progress.startDate, 3, 6);
@@ -552,7 +549,7 @@ function viewToday() {
       <p>The 4-week plan ended on ${esc(formatLong(end))}. Set a new start date to run it again. Your scores stay on this device.</p>
       ${startDateCard(true)}
       <p><a class="text-link" href="${href}">Open week 4 ${esc(weekday)} for a review session</a></p>
-      <p><a class="text-link" href="#/drills">Keep drilling</a></p>
+      <p><a class="text-link" href="#/drills">Open the lessons</a></p>
       <p><a class="text-link" href="#/plan/all">See the full plan</a></p>`);
   }
   return page(dayInner(slot.weekIndex, slot.weekdayIndex, { heading: "Today", isToday: true }));
@@ -687,37 +684,45 @@ function videoBlock(kind, id, label) {
   return `<video class="demo-video" controls playsinline preload="none" poster="${base}.jpg" aria-label="Demo of ${esc(label)}"><source src="${base}.mp4" type="video/mp4">This browser cannot play the video.</video>`;
 }
 
-function demoDetails(kind, id, label) {
-  const chord = kind === "chord" ? chordById(id) : null;
-  const summary = chord ? `<p class="help">${esc(fretSummary(chord))}</p>` : "";
-  return `<details class="demo-fold"><summary>Play ${esc(label)} demo</summary>${summary}${videoBlock(kind, id, label)}</details>`;
+function chordLessonMedia(chord) {
+  if (!chord) return "";
+  return `<div class="lesson-video"><p class="help">${esc(chord.name)}. ${esc(fretSummary(chord))}</p>${videoBlock("chord", chord.id, chord.name)}</div>`;
 }
 
-function chordList(labels) {
+function lessonMediaForDrill(drillRef) {
+  if (!drillRef) return "";
+  const pair = pairById(drillRef);
+  if (pair) return pair.chords.map((name) => chordLessonMedia(chordByName(name))).join("");
+  const pattern = patternById(drillRef);
+  if (!pattern) return "";
+  return `<div class="lesson-video">${videoBlock("strum", pattern.id, pattern.name)}</div>`;
+}
+
+function chordList(labels, withVideo) {
   if (!labels || !labels.length) return `<p>Chords: none listed</p>`;
   const items = labels.map((label) => {
-    const plays = chordIdsForLabel(label).map((id) => {
-      const chord = chordById(id);
-      return chord ? demoDetails("chord", chord.id, chord.name) : "";
-    }).join("");
+    const plays = withVideo
+      ? chordIdsForLabel(label).map((id) => chordLessonMedia(chordById(id))).join("")
+      : "";
     return `<li class="chord-chip"><span class="chord-name">${esc(label)}</span>${plays}</li>`;
   }).join("");
   return `<ul class="chord-list">${items}</ul>`;
 }
 
-function strumLine(song) {
+function strumLine(song, withVideo) {
   const note = song.strumNote ? `<p>${esc(song.strumNote)}</p>` : "";
   if (!song.strum) return `<h3>Strum</h3><p>Not listed</p>${note}`;
   const pattern = patternById(song.strum);
   const name = pattern
     ? `<a href="#/drills/strum/${esc(pattern.id)}">${esc(pattern.name)}</a>`
     : esc(song.strum);
-  return `<h3>Strum</h3><p>${name}</p>${note}`;
+  const video = withVideo && pattern ? `<div class="lesson-video">${videoBlock("strum", pattern.id, pattern.name)}</div>` : "";
+  return `<h3>Strum</h3><p>${name}</p>${note}${video}`;
 }
 
 function songArticle(song, heading) {
   const title = heading ? `<h1>${esc(song.title)}</h1>` : `<h2>${esc(song.title)}</h2>`;
-  const chordBlock = chordList(song.chords);
+  const chordBlock = chordList(song.chords, heading);
   const alt = song.altSource ? `<p>Also: ${externalLink(song.altSource.url, song.altSource.label)}</p>` : "";
   const sourceNote = song.sourceNote ? `<p>${esc(song.sourceNote)}</p>` : "";
   const favorite = song.favorite ? `<p class="pill">Favorite</p>` : "";
@@ -731,7 +736,7 @@ function songArticle(song, heading) {
       ${flagHtml(song.chordsFlag)}
       <h3>Chords</h3>
       ${chordBlock}
-      ${strumLine(song)}
+      ${strumLine(song, heading)}
       <h3>Why it fits</h3>
       <p>${esc(song.reason || "")}</p>
       ${source}
@@ -772,7 +777,7 @@ function defaultAccent(pattern) {
 }
 
 function viewDrills() {
-  setTitle("Drills");
+  setTitle("Lessons");
   const pairs = drills.chordChangeDrill.pairs
     .map((pair) => {
       const targets = [1, 2, 3, 4]
@@ -798,13 +803,12 @@ function viewDrills() {
         </a>`;
     })
     .join("");
-  return page(`<h1>Drills</h1>
+  return page(`<h1>Lessons</h1>
     <p class="callout">${esc(drills.note || "")}</p>
     <section class="card">
       <h2>Metronome</h2>
       ${metronomePanel({ note: drills.metronomeNote })}
     </section>
-    <p><a class="text-link" href="#/demos">Chord and strum demos</a></p>
     <h2>Chord changes</h2>
     <p>${esc(drills.chordChangeDrill.howTo)}</p>
     <div class="day-grid">${pairs}</div>
@@ -816,7 +820,7 @@ function viewChord(id) {
   const pair = pairById(id);
   if (!pair) {
     setTitle("Drill");
-    return page(`<h1>Drill not found</h1><p><a href="#/drills">All drills</a></p>`);
+    return page(`<h1>Lesson not found</h1><p><a href="#/drills">All lessons</a></p>`);
   }
   setTitle(pair.chords.join(" to "));
   const rows = [1, 2, 3, 4]
@@ -827,16 +831,13 @@ function viewChord(id) {
     })
     .join("");
   const today = isoDate(new Date());
-  return page(`<p><a class="text-link" href="#/drills">All drills</a></p>
+  return page(`<p><a class="text-link" href="#/drills">All lessons</a></p>
     <article class="card">
       <h1>${esc(pair.chords.join(" to "))}</h1>
       <p>Level: ${esc(pair.level)}</p>
       <p>${esc(pair.tip)}</p>
       <p>${esc(drills.chordChangeDrill.howTo)}</p>
-      ${pair.chords.map((name) => {
-        const chord = chordByName(name);
-        return chord ? demoDetails("chord", chord.id, chord.name) : "";
-      }).join("")}
+      ${pair.chords.map((name) => chordLessonMedia(chordByName(name))).join("")}
       <table>
         <caption>One-minute change targets</caption>
         <thead><tr><th scope="col">Week</th><th scope="col">Target</th></tr></thead>
@@ -852,19 +853,19 @@ function viewStrum(id) {
   const pattern = patternById(id);
   if (!pattern) {
     setTitle("Pattern");
-    return page(`<h1>Pattern not found</h1><p><a href="#/drills">All drills</a></p>`);
+    return page(`<h1>Lesson not found</h1><p><a href="#/drills">All lessons</a></p>`);
   }
   setTitle(pattern.name);
   const note = pattern.bpmNote ? `<p>${esc(pattern.bpmNote)}</p>` : "";
   const today = isoDate(new Date());
   const accent = defaultAccent(pattern);
-  return page(`<p><a class="text-link" href="#/drills">All drills</a></p>
+  return page(`<p><a class="text-link" href="#/drills">All lessons</a></p>
     <article class="card">
       <h1>${esc(pattern.name)}</h1>
       <p>Level: ${esc(pattern.level)}</p>
       <p>Time: ${esc(pattern.timeSignature)}</p>
       <p class="pattern">${esc(pattern.pattern)}</p>
-      ${demoDetails("strum", pattern.id, pattern.name)}
+      <div class="lesson-video">${videoBlock("strum", pattern.id, pattern.name)}</div>
       <p>${esc(pattern.instructions)}</p>
       <p>Start BPM: ${esc(String(pattern.bpm.start))}. Goal BPM: ${esc(String(pattern.bpm.goal))}.</p>
       ${note}
@@ -908,7 +909,7 @@ function minutesChart(points) {
       const h = point.minutes === 0 ? 3 : Math.max(4, Math.round((point.minutes / max) * (height - 18)));
       const x = index * (barW + gap);
       const y = height - h;
-      const fill = point.minutes === 0 ? "#e0d3c0" : "#6f2c12";
+      const fill = point.minutes === 0 ? "#e6d2b0" : "#7a3a1a";
       return `<rect x="${x}" y="${y}" width="${barW}" height="${h}" rx="2" fill="${fill}"><title>${esc(point.date)}: ${point.minutes} min</title></rect>`;
     })
     .join("");
@@ -928,14 +929,14 @@ function scoreChart(logs, goal) {
   });
   const path = coords.map((coord, index) => `${index === 0 ? "M" : "L"} ${coord.x.toFixed(1)} ${coord.y.toFixed(1)}`).join(" ");
   const dots = coords
-    .map((coord) => `<circle cx="${coord.x.toFixed(1)}" cy="${coord.y.toFixed(1)}" r="4" fill="#6f2c12"><title>${esc(coord.entry.date)}: ${coord.entry.value}</title></circle>`)
+    .map((coord) => `<circle cx="${coord.x.toFixed(1)}" cy="${coord.y.toFixed(1)}" r="4" fill="#7a3a1a"><title>${esc(coord.entry.date)}: ${coord.entry.value}</title></circle>`)
     .join("");
   let goalLine = "";
   if (goal) {
     const y = height - padY - (goal / max) * (height - padY * 2);
     goalLine = `<line x1="0" x2="${width}" y1="${y.toFixed(1)}" y2="${y.toFixed(1)}" stroke="#14532d" stroke-dasharray="4 4" stroke-width="2"></line>`;
   }
-  return `<div class="chart-scroll"><svg class="chart" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" aria-hidden="true"><path d="${path}" fill="none" stroke="#6f2c12" stroke-width="2"></path>${goalLine}${dots}</svg></div>`;
+  return `<div class="chart-scroll"><svg class="chart" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" aria-hidden="true"><path d="${path}" fill="none" stroke="#7a3a1a" stroke-width="2"></path>${goalLine}${dots}</svg></div>`;
 }
 
 function activeChart() {
@@ -1077,31 +1078,17 @@ function viewProgress() {
     </section>`);
 }
 
-function viewDemos(focus) {
-  setTitle("Demos");
-  const note = chords && chords.note ? `<p>${esc(chords.note)}</p>` : "";
-  const chordCards = ((chords && chords.chords) || []).map((chord) => {
-    const jump = focus && focus.kind === "chord" && focus.id === chord.id;
-    return `<article class="card" id="demo-chord-${esc(chord.id)}"${jump ? ' data-jump tabindex="-1"' : ""}>
-      <h2>${esc(chord.name)}</h2>
-      <p>${esc(fretSummary(chord))}</p>
-      ${videoBlock("chord", chord.id, chord.name)}
-    </article>`;
-  }).join("");
-  const strumCards = drills.strumPatterns.map((pattern) => {
-    const jump = focus && focus.kind === "strum" && focus.id === pattern.id;
-    return `<article class="card" id="demo-strum-${esc(pattern.id)}"${jump ? ' data-jump tabindex="-1"' : ""}>
-      <h2>${esc(pattern.name)}</h2>
-      <p class="pattern">${esc(pattern.pattern)}</p>
-      ${videoBlock("strum", pattern.id, pattern.name)}
-    </article>`;
-  }).join("");
-  return page(`<h1>Demos</h1>
-    ${note}
-    <h2>Chords</h2>
-    ${chordCards}
-    <h2>Strums and fingerpicking</h2>
-    ${strumCards}`);
+function lessonHashForDemo(kind, id) {
+  if (!drills || !chords) return "#/drills";
+  if (kind === "strum" && id && patternById(id)) return `#/drills/strum/${encodeURIComponent(id)}`;
+  if (kind === "chord" && id) {
+    const chord = chordById(id);
+    const pair = chord && drills
+      ? drills.chordChangeDrill.pairs.find((item) => item.chords.some((name) => name.toLowerCase() === chord.name.toLowerCase()))
+      : null;
+    if (pair) return `#/drills/chord/${encodeURIComponent(pair.id)}`;
+  }
+  return "#/drills";
 }
 
 function viewTips() {
@@ -1120,8 +1107,7 @@ function viewCredits() {
   const dedicationBlock = message
     ? `<p class="dedication">${esc(message)}</p>`
     : "";
-  const callout = `<p class="callout">Inspired by <strong>@mysteriouskat</strong>. This app and plan are an independent, fan-made practice aid. It is not made by, approved by, or affiliated with @mysteriouskat.</p>`;
-  return page(`<article class="prose">${dedicationBlock}${callout}${renderMarkdown(credits)}</article>`);
+  return page(`<article class="prose">${dedicationBlock}${renderMarkdown(credits)}</article>`);
 }
 
 function view(route) {
@@ -1145,7 +1131,7 @@ function view(route) {
     case "progress":
       return viewProgress();
     case "demos":
-      return viewDemos(route.focusKind ? { kind: route.focusKind, id: route.focusId } : null);
+      return page(`<h1>Lessons</h1><p><a href="${lessonHashForDemo(route.focusKind, route.focusId)}">Open the lesson</a></p>`);
     case "tips":
       return viewTips();
     case "credits":
@@ -1158,6 +1144,13 @@ function view(route) {
 
 function render({ routeChange = false } = {}) {
   const route = parseRoute();
+  if (route.name === "demos") {
+    const next = lessonHashForDemo(route.focusKind, route.focusId);
+    if (location.hash !== next) {
+      location.replace(next);
+      return;
+    }
+  }
   const y = routeChange ? 0 : window.scrollY;
   const details = routeChange ? null : [...main.querySelectorAll("details")].map((node) => node.open);
   let html = "";
