@@ -37,6 +37,3 @@ Drills build skill, songs build joy. Always end the session with a few minutes o
 
 ## 12. Rest is part of the plan
 Take a light day and a review day each week. Your hands need recovery, and your skills settle in while you rest.
-
-## Credit
-Inspired by @mysteriouskat.
